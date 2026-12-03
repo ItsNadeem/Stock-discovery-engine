@@ -170399,3 +170399,423 @@ Enriching top 0 with Screener.in...
 2026-12-02 12:08:47,068 [INFO]   Tracker: 0 enriched, 0 watch_now (regime=BULL), 210 total in history
 2026-12-02 12:08:47,072 [INFO] 
 ✅ Done — L1:18 L2:0 Conviction:0 WatchNow:0
+2026-12-03 15:54:13,337 [INFO] ╔══════════════════════════════════════════════════════╗
+2026-12-03 15:54:13,337 [INFO] ║  MULTIBAGGER DISCOVERY ENGINE v5                    ║
+2026-12-03 15:54:13,337 [INFO] ║  L1: Momentum  L2: DNA + Concall + Screener        ║
+2026-12-03 15:54:13,337 [INFO] ╚══════════════════════════════════════════════════════╝
+2026-12-03 15:54:13,337 [INFO] 
+▶ Market regime...
+2026-12-03 15:54:13,937 [INFO]   BULL — All EMAs stacked, index above 200EMA. Breakout conditions favourable. (Smallcap 100 data unavailable — using Nifty 50)
+2026-12-03 15:54:13,937 [INFO] Fetching NSE equity list from NSE archives...
+2026-12-03 15:54:14,047 [INFO] Fetched 2641 NSE symbols
+2026-12-03 15:54:14,049 [INFO] 
+▶ Layer 1: Swing Breakout...
+2026-12-03 15:54:14,049 [INFO] ══════════════════════════════════════════════════════
+2026-12-03 15:54:14,049 [INFO]   MULTIBAGGER DISCOVERY ENGINE v4 — SCAN START
+2026-12-03 15:54:14,049 [INFO]   v4: Volatility-adjusted momentum | Sector filter | Liquidity gate
+2026-12-03 15:54:14,049 [INFO] ══════════════════════════════════════════════════════
+2026-12-03 15:54:14,050 [INFO] Loaded 2641 symbols from cache
+2026-12-03 15:54:14,051 [INFO] Universe: 2641 NSE symbols
+2026-12-03 15:54:14,051 [INFO] Fetching Nifty 50 returns for relative strength calculation...
+2026-12-03 15:54:14,132 [INFO]   Nifty returns loaded: 61 days
+2026-12-03 15:54:14,132 [INFO] Fetching sector momentum (NSE sector indices 3M returns)...
+2026-12-03 15:54:16,047 [INFO]   Sector momentum: {'IT': 2.5, 'Pharma': 11.6, 'Auto': -1.3, 'Metals': -10.4, 'Energy': -1.5, 'FMCG': 5.0, 'Realty': 7.0, 'Infra': 2.8, 'Midcap': -1.6}
+2026-12-03 15:54:16,047 [INFO] Stage 1: Volatility-adjusted momentum scan...
+2026-12-03 15:54:16,047 [INFO]   Batch 1/53 (50 symbols)...
+2026-12-03 15:54:22,809 [INFO]     ✓ AARTIPHARM.NS    ₹1070.7   MomScore=1.32  6M=+73%  12M=+51%  Sector=Pharma  ADX=76.1
+2026-12-03 15:54:24,093 [INFO]     ✓ ABB.NS           ₹7439.0   MomScore=0.77  6M=+5%  12M=+45%  Sector=Other  ADX=38.4
+2026-12-03 15:54:30,507 [INFO]   Batch 2/53 (50 symbols)...
+2026-12-03 15:54:37,737 [INFO]     ✓ AERONEU.NS       ₹97.0     MomScore=0.37  6M=+12%  12M=+26%  Sector=FMCG  ADX=70.6
+2026-12-03 15:54:38,531 [INFO]     ✓ AFFLE.NS         ₹1617.6   MomScore=0.10  6M=+10%  12M=-3%  Sector=Other  ADX=40.9
+2026-12-03 15:54:40,140 [INFO]     ✓ AGIIL.NS         ₹325.3    MomScore=0.02  6M=-16%  12M=+18%  Sector=Realty  ADX=67.8
+2026-12-03 15:54:44,970 [INFO]   Batch 3/53 (50 symbols)...
+2026-12-03 15:54:56,638 [INFO]     ✓ ANANDRATHI.NS    ₹2425.0   MomScore=2.75  6M=+36%  12M=+68%  Sector=Financial Services  ADX=50.7
+2026-12-03 15:54:59,407 [INFO]   Batch 4/53 (50 symbols)...
+2026-12-03 15:55:02,014 [INFO]     ✓ ANGELONE.NS      ₹393.5    MomScore=0.77  6M=+18%  12M=+47%  Sector=Financial Services  ADX=75.3
+2026-12-03 15:55:04,213 [INFO]     ✓ ANTHEM.NS        ₹1021.1   MomScore=1.67  6M=+36%  12M=+62%  Sector=Pharma  ADX=58.2
+2026-12-03 15:55:14,112 [INFO]   Batch 5/53 (50 symbols)...
+2026-12-03 15:55:18,715 [INFO]     ✓ ARVSMART.NS      ₹700.05   MomScore=0.56  6M=+20%  12M=+22%  Sector=Realty  ADX=27.7
+2026-12-03 15:55:26,044 [INFO]     ✓ ATHERENERG.NS    ₹1978.0   MomScore=2.89  6M=+94%  12M=+186%  Sector=FMCG  ADX=47.6
+2026-12-03 15:55:28,648 [INFO]     ✓ AUROPHARMA.NS    ₹1878.4   MomScore=1.63  6M=+31%  12M=+56%  Sector=Pharma  ADX=52.6
+2026-12-03 15:55:30,853 [INFO]   Batch 6/53 (50 symbols)...
+2026-12-03 15:55:40,391 [INFO]     ✓ BAJAJHCARE.NS    ₹356.0    MomScore=0.04  6M=+20%  12M=-16%  Sector=Pharma  ADX=46.7
+2026-12-03 15:55:45,513 [INFO]   Batch 7/53 (50 symbols)...
+2026-12-03 15:55:49,977 [INFO]     ✓ BANKINDIA.NS     ₹160.98   MomScore=0.39  6M=+15%  12M=+12%  Sector=Financial Services  ADX=88.3
+2026-12-03 15:55:51,875 [INFO]     ✓ BBOX.NS          ₹944.35   MomScore=0.67  6M=-10%  12M=+74%  Sector=IT  ADX=56.4
+2026-12-03 15:55:54,023 [INFO]     ✓ BECTORFOOD.NS    ₹215.0    MomScore=0.12  6M=+26%  12M=-16%  Sector=FMCG  ADX=51.6
+2026-12-03 15:55:54,557 [INFO]     ✓ BEL.NS           ₹424.2    MomScore=0.14  6M=+4%  12M=+3%  Sector=Other  ADX=44.3
+2026-12-03 15:55:55,158 [INFO]     ✓ BELRISE.NS       ₹241.33   MomScore=0.83  6M=+10%  12M=+52%  Sector=FMCG  ADX=56.2
+2026-12-03 15:55:55,352 [INFO]     ✓ BEML.NS          ₹2374.0   MomScore=0.75  6M=+36%  12M=+28%  Sector=Other  ADX=48.3
+2026-12-03 15:56:00,908 [INFO]   Batch 8/53 (50 symbols)...
+2026-12-03 15:56:16,071 [INFO]   Batch 9/53 (50 symbols)...
+2026-12-03 15:56:22,720 [INFO]     ✓ BSE.NS           ₹4078.6   MomScore=0.60  6M=+3%  12M=+42%  Sector=Financial Services  ADX=59.5
+2026-12-03 15:56:31,682 [INFO]   Batch 10/53 (50 symbols)...
+2026-12-03 15:56:39,143 [INFO]     ✓ CHALET.NS        ₹893.15   MomScore=0.31  6M=+16%  12M=+2%  Sector=FMCG  ADX=41.4
+2026-12-03 15:56:46,793 [INFO]   Batch 11/53 (50 symbols)...
+2026-12-03 15:57:01,879 [INFO]   Batch 12/53 (50 symbols)...
+2026-12-03 15:57:06,389 [INFO]     ✓ DALMIASUG.NS     ₹506.55   MomScore=1.14  6M=+54%  12M=+64%  Sector=FMCG  ADX=29.1
+2026-12-03 15:57:07,412 [INFO]     ✓ DATAPATTNS.NS    ₹4425.0   MomScore=0.60  6M=+11%  12M=+51%  Sector=Other  ADX=33.8
+2026-12-03 15:57:08,695 [INFO]     ✓ DBOL.NS          ₹156.95   MomScore=1.55  6M=+43%  12M=+116%  Sector=FMCG  ADX=39.3
+2026-12-03 15:57:12,921 [INFO]     ✓ DEEPAKFERT.NS    ₹1512.8   MomScore=0.20  6M=+8%  12M=+9%  Sector=Other  ADX=62.7
+2026-12-03 15:57:18,234 [INFO]   Batch 13/53 (50 symbols)...
+2026-12-03 15:57:21,243 [INFO]     ✓ DHAMPURSUG.NS    ₹194.32   MomScore=1.05  6M=+41%  12M=+54%  Sector=FMCG  ADX=27.8
+2026-12-03 15:57:21,455 [INFO]     ✓ DHANBANK.NS      ₹41.9     MomScore=0.72  6M=+23%  12M=+53%  Sector=Financial Services  ADX=62.1
+2026-12-03 15:57:25,727 [INFO]     ✓ DIVISLAB.NS      ₹12681.0  MomScore=3.43  6M=+94%  12M=+96%  Sector=Pharma  ADX=66.0
+2026-12-03 15:57:26,003 [INFO]     ✓ DIXON.NS         ₹13200.0  MomScore=0.08  6M=+18%  12M=-11%  Sector=IT  ADX=43.0
+2026-12-03 15:57:33,455 [INFO]   Batch 14/53 (50 symbols)...
+2026-12-03 15:57:36,153 [INFO]     ✓ DWARKESH.NS      ₹49.25    MomScore=0.31  6M=+12%  12M=+20%  Sector=FMCG  ADX=63.3
+2026-12-03 15:57:39,401 [INFO]     ✓ EICHERMOT.NS     ₹8172.0   MomScore=0.55  6M=+16%  12M=+15%  Sector=FMCG  ADX=73.8
+2026-12-03 15:57:48,290 [INFO]   Batch 15/53 (50 symbols)...
+2026-12-03 15:57:51,588 [INFO]     ✓ ENGINERSIN.NS    ₹310.45   MomScore=1.02  6M=+38%  12M=+60%  Sector=Other  ADX=40.9
+2026-12-03 15:57:52,352 [INFO]     ✓ ENRIN.NS         ₹3418.0   MomScore=0.03  6M=-7%  12M=+10%  Sector=Other  ADX=35.2
+2026-12-03 15:57:56,253 [INFO]     ✓ ETERNAL.NS       ₹375.95   MomScore=1.10  6M=+52%  12M=+22%  Sector=FMCG  ADX=51.7
+2026-12-03 15:58:03,707 [INFO]   Batch 16/53 (50 symbols)...
+2026-12-03 15:58:07,118 [INFO]     ✓ FILATEX.NS       ₹112.71   MomScore=2.36  6M=+134%  12M=+109%  Sector=FMCG  ADX=50.9
+2026-12-03 15:58:13,435 [INFO]     ✓ GAIL.NS          ₹189.96   MomScore=0.43  6M=+16%  12M=+6%  Sector=IT  ADX=40.4
+2026-12-03 15:58:18,701 [INFO]   Batch 17/53 (50 symbols)...
+2026-12-03 15:58:28,634 [INFO]     ✓ GLAND.NS         ₹3471.8   MomScore=2.20  6M=+57%  12M=+96%  Sector=Pharma  ADX=55.9
+2026-12-03 15:58:29,534 [INFO]     ✓ GLENMARK.NS      ₹2932.0   MomScore=1.51  6M=+35%  12M=+53%  Sector=Pharma  ADX=76.8
+2026-12-03 15:58:34,874 [INFO]   Batch 18/53 (50 symbols)...
+2026-12-03 15:58:49,631 [INFO]   Batch 19/53 (50 symbols)...
+2026-12-03 15:58:58,844 [INFO]     ✓ HATSUN.NS        ₹1137.2   MomScore=0.51  6M=+24%  12M=+8%  Sector=FMCG  ADX=54.0
+2026-12-03 15:59:02,112 [INFO]     ✓ HDFCBANK.NS      ₹862.0    MomScore=0.07  6M=+16%  12M=-13%  Sector=Financial Services  ADX=81.8
+2026-12-03 15:59:04,694 [INFO]   Batch 20/53 (50 symbols)...
+2026-12-03 15:59:20,080 [INFO]   Batch 21/53 (50 symbols)...
+2026-12-03 15:59:27,945 [INFO]     ✓ IDFCFIRSTB.NS    ₹85.43    MomScore=0.40  6M=+19%  12M=+7%  Sector=Financial Services  ADX=81.5
+2026-12-03 15:59:35,620 [INFO]   Batch 22/53 (50 symbols)...
+2026-12-03 15:59:38,545 [INFO]     ✓ INDGN.NS         ₹684.6    MomScore=1.08  6M=+32%  12M=+31%  Sector=Pharma  ADX=50.0
+2026-12-03 15:59:38,776 [INFO]     ✓ INDHOTEL.NS      ₹901.9    MomScore=1.20  6M=+38%  12M=+24%  Sector=FMCG  ADX=58.1
+2026-12-03 15:59:46,848 [INFO]     ✓ INOXINDIA.NS     ₹2240.6   MomScore=1.60  6M=+52%  12M=+91%  Sector=Other  ADX=37.7
+2026-12-03 15:59:50,298 [INFO]   Batch 23/53 (50 symbols)...
+2026-12-03 15:59:57,398 [INFO]     ✓ ITCHOTELS.NS     ₹198.74   MomScore=0.41  6M=+30%  12M=-4%  Sector=FMCG  ADX=72.0
+2026-12-03 15:59:59,797 [INFO]     ✓ J&KBANK.NS       ₹145.63   MomScore=0.38  6M=-2%  12M=+37%  Sector=Financial Services  ADX=69.5
+2026-12-03 16:00:06,167 [INFO]   Batch 24/53 (50 symbols)...
+2026-12-03 16:00:17,303 [INFO]     ✓ JSWCEMENT.NS     ₹127.77   MomScore=0.18  6M=-0%  12M=+11%  Sector=Other  ADX=42.6
+2026-12-03 16:00:23,196 [INFO]   Batch 25/53 (50 symbols)...
+2026-12-03 16:00:26,659 [INFO]     ✓ KAJARIACER.NS    ₹1249.1   MomScore=0.51  6M=+14%  12M=+16%  Sector=Other  ADX=28.4
+2026-12-03 16:00:40,571 [INFO]   Batch 26/53 (50 symbols)...
+2026-12-03 16:00:46,299 [INFO]     ✓ KITEX.NS         ₹183.9    MomScore=0.01  6M=+14%  12M=-13%  Sector=FMCG  ADX=50.9
+2026-12-03 16:00:47,693 [INFO]     ✓ KMSUGAR.NS       ₹34.35    MomScore=0.61  6M=+30%  12M=+26%  Sector=FMCG  ADX=39.2
+2026-12-03 16:00:49,249 [INFO]     ✓ KOPRAN.NS        ₹290.85   MomScore=1.65  6M=+59%  12M=+122%  Sector=Pharma  ADX=31.7
+2026-12-03 16:00:52,266 [INFO]     ✓ KPRMILL.NS       ₹1217.3   MomScore=0.29  6M=+12%  12M=+12%  Sector=FMCG  ADX=53.7
+2026-12-03 16:00:56,844 [INFO]   Batch 27/53 (50 symbols)...
+2026-12-03 16:01:12,974 [INFO]   Batch 28/53 (50 symbols)...
+2026-12-03 16:01:18,982 [INFO]     ✓ LOTUSDEV.NS      ₹234.55   MomScore=1.20  6M=+72%  12M=+39%  Sector=Other  ADX=41.5
+2026-12-03 16:01:28,598 [INFO]   Batch 29/53 (50 symbols)...
+2026-12-03 16:01:36,348 [INFO]     ✓ MANKIND.NS       ₹2735.0   MomScore=0.63  6M=+15%  12M=+21%  Sector=Pharma  ADX=68.6
+2026-12-03 16:01:38,155 [INFO]     ✓ MARICO.NS        ₹939.3    MomScore=1.03  6M=+16%  12M=+28%  Sector=FMCG  ADX=58.4
+2026-12-03 16:01:41,946 [INFO]     ✓ MBAPL.NS         ₹198.0    MomScore=3.00  6M=+84%  12M=+146%  Sector=Other  ADX=56.6
+2026-12-03 16:01:43,946 [INFO]   Batch 30/53 (50 symbols)...
+2026-12-03 16:01:47,939 [INFO]     ✓ MCX.NS           ₹4070.0   MomScore=1.76  6M=+44%  12M=+98%  Sector=Financial Services  ADX=58.2
+2026-12-03 16:01:48,152 [INFO]     ✓ MEDANTA.NS       ₹1469.4   MomScore=0.63  6M=+22%  12M=+16%  Sector=Pharma  ADX=60.8
+2026-12-03 16:01:56,655 [INFO]     ✓ MMFL.NS          ₹674.6    MomScore=1.66  6M=+55%  12M=+110%  Sector=Other  ADX=53.3
+2026-12-03 16:01:58,876 [INFO]   Batch 31/53 (50 symbols)...
+2026-12-03 16:02:14,162 [INFO]   Batch 32/53 (50 symbols)...
+2026-12-03 16:02:18,468 [INFO]     ✓ MWL.NS           ₹41.97    MomScore=1.23  6M=+10%  12M=+78%  Sector=Other  ADX=70.8
+2026-12-03 16:02:22,367 [INFO]     ✓ NAVINFLUOR.NS    ₹10785.0  MomScore=1.93  6M=+54%  12M=+87%  Sector=Other  ADX=77.8
+2026-12-03 16:02:26,354 [INFO]     ✓ NEOGEN.NS        ₹2996.9   MomScore=2.04  6M=+58%  12M=+153%  Sector=Other  ADX=47.8
+2026-12-03 16:02:29,488 [INFO]   Batch 33/53 (50 symbols)...
+2026-12-03 16:02:45,147 [INFO]   Batch 34/53 (50 symbols)...
+2026-12-03 16:02:48,181 [INFO]     ✓ NUVOCO.NS        ₹352.5    MomScore=0.11  6M=+7%  12M=+1%  Sector=Other  ADX=48.6
+2026-12-03 16:02:48,401 [INFO]     ✓ NYKAA.NS         ₹365.0    MomScore=1.34  6M=+36%  12M=+38%  Sector=FMCG  ADX=45.8
+2026-12-03 16:02:48,971 [INFO]     ✓ OBEROIRLTY.NS    ₹1908.0   MomScore=0.57  6M=+17%  12M=+15%  Sector=Realty  ADX=76.3
+2026-12-03 16:02:56,872 [INFO]     ✓ ORIENTHOT.NS     ₹179.73   MomScore=1.36  6M=+79%  12M=+49%  Sector=FMCG  ADX=58.1
+2026-12-03 16:03:00,313 [INFO]   Batch 35/53 (50 symbols)...
+2026-12-03 16:03:07,855 [INFO]     ✓ PARAGMILK.NS     ₹338.45   MomScore=0.39  6M=+39%  12M=+0%  Sector=FMCG  ADX=55.0
+2026-12-03 16:03:08,066 [INFO]     ✓ PARAS.NS         ₹1431.9   MomScore=1.62  6M=+71%  12M=+99%  Sector=Other  ADX=29.2
+2026-12-03 16:03:12,376 [INFO]     ✓ PDSL.NS          ₹465.5    MomScore=0.98  6M=+55%  12M=+28%  Sector=Other  ADX=76.3
+2026-12-03 16:03:15,817 [INFO]   Batch 36/53 (50 symbols)...
+2026-12-03 16:03:18,708 [INFO]     ✓ PETRONET.NS      ₹333.75   MomScore=0.88  6M=+28%  12M=+26%  Sector=Energy  ADX=54.1
+2026-12-03 16:03:20,332 [INFO]     ✓ PGIL.NS          ₹1544.6   MomScore=1.80  6M=+90%  12M=+78%  Sector=FMCG  ADX=38.0
+2026-12-03 16:03:28,649 [INFO]     ✓ POONAWALLA.NS    ₹499.15   MomScore=0.42  6M=+25%  12M=+6%  Sector=Financial Services  ADX=63.5
+2026-12-03 16:03:29,328 [INFO]     ✓ POWERINDIA.NS    ₹32700.0  MomScore=0.45  6M=-7%  12M=+47%  Sector=Other  ADX=38.1
+2026-12-03 16:03:31,328 [INFO]   Batch 37/53 (50 symbols)...
+2026-12-03 16:03:34,607 [INFO]     ✓ PPLPHARMA.NS     ₹252.55   MomScore=1.12  6M=+51%  12M=+35%  Sector=Pharma  ADX=30.5
+2026-12-03 16:03:38,449 [INFO]     ✓ PRESTIGE.NS      ₹1775.0   MomScore=0.54  6M=+32%  12M=+7%  Sector=Realty  ADX=63.4
+2026-12-03 16:03:46,339 [INFO]   Batch 38/53 (50 symbols)...
+2026-12-03 16:03:56,578 [INFO]     ✓ RATNAVEER.NS     ₹453.4    MomScore=3.47  6M=+170%  12M=+207%  Sector=Other  ADX=29.9
+2026-12-03 16:04:00,464 [INFO]   Batch 39/53 (50 symbols)...
+2026-12-03 16:04:10,712 [INFO]     ✓ RKFORGE.NS       ₹817.75   MomScore=1.25  6M=+48%  12M=+52%  Sector=Other  ADX=49.9
+2026-12-03 16:04:16,485 [INFO]   Batch 40/53 (50 symbols)...
+2026-12-03 16:04:27,922 [INFO]     ✓ SAKHTISUG.NS     ₹20.27    MomScore=0.27  6M=+17%  12M=+5%  Sector=FMCG  ADX=53.4
+2026-12-03 16:04:30,655 [INFO]   Batch 41/53 (50 symbols)...
+2026-12-03 16:04:34,412 [INFO]     ✓ SAMBHV.NS        ₹175.29   MomScore=1.36  6M=+66%  12M=+65%  Sector=Other  ADX=26.5
+2026-12-03 16:04:39,658 [INFO]     ✓ SBC.NS           ₹71.39    MomScore=4.60  6M=+94%  12M=+176%  Sector=FMCG  ADX=31.8
+2026-12-03 16:04:45,182 [INFO]   Batch 42/53 (50 symbols)...
+2026-12-03 16:04:52,697 [INFO]     ✓ SHAILY.NS        ₹3457.3   MomScore=0.44  6M=+13%  12M=+32%  Sector=Other  ADX=26.9
+2026-12-03 16:04:54,638 [INFO]     ✓ SHARDAMOTR.NS    ₹1103.5   MomScore=0.81  6M=+36%  12M=+24%  Sector=FMCG  ADX=84.9
+2026-12-03 16:04:59,356 [INFO]   Batch 43/53 (50 symbols)...
+2026-12-03 16:05:04,750 [INFO]     ✓ SHREEJISPG.NS    ₹926.5    MomScore=3.67  6M=+100%  12M=+202%  Sector=Other  ADX=68.6
+2026-12-03 16:05:07,625 [INFO]     ✓ SHYAMMETL.NS     ₹1364.3   MomScore=1.79  6M=+40%  12M=+66%  Sector=Other  ADX=58.5
+2026-12-03 16:05:08,990 [INFO]     ✓ SIGACHI.NS       ₹30.62    MomScore=0.27  6M=+42%  12M=-12%  Sector=Pharma  ADX=43.5
+2026-12-03 16:05:15,225 [INFO]   Batch 44/53 (50 symbols)...
+2026-12-03 16:05:17,925 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:18,057 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:18,366 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:18,565 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:18,866 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:19,045 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:19,284 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:19,560 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:19,785 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:19,923 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:20,172 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:20,310 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:20,505 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:20,738 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:20,983 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:21,158 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:21,403 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:21,594 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:21,905 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:22,048 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:22,309 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:22,487 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:22,841 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:23,054 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:23,282 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:23,451 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:23,692 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:23,855 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:24,222 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:24,478 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:24,784 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:24,976 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:25,216 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:25,417 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:25,709 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:25,868 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:26,098 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:26,231 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:26,523 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:26,695 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:26,997 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:27,201 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:27,435 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:27,630 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:27,875 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:28,081 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:28,321 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:28,506 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:28,826 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:28,974 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:29,184 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:29,369 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:29,563 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:29,738 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:30,015 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:30,195 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:30,466 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:30,660 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:30,928 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:31,077 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:31,331 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:31,539 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:31,745 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:31,934 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:32,047 [INFO]     ✓ SONACOMS.NS      ₹969.0    MomScore=2.35  6M=+61%  12M=+92%  Sector=Other  ADX=29.2
+2026-12-03 16:05:33,116 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:33,485 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:33,760 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:33,917 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:34,150 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:34,287 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:34,657 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:34,871 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:35,090 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:35,239 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:35,473 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:35,690 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:35,939 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:36,141 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:36,342 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:36,520 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:36,784 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:36,916 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:37,157 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:37,334 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:37,621 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:37,776 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:38,127 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:38,396 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:39,227 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:39,430 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:39,685 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:39,837 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:40,069 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:40,266 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:40,562 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:40,705 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:40,906 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:41,113 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:41,343 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:41,584 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:43,773 [INFO]   Batch 45/53 (50 symbols)...
+2026-12-03 16:05:46,487 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:46,687 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:46,932 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:47,112 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:47,333 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:47,472 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:47,697 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:47,832 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:48,148 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:48,283 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:48,485 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:48,655 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:48,857 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:48,984 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:49,205 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:49,351 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:49,607 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:49,779 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:50,027 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:50,196 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:50,412 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:50,582 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:50,771 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:50,946 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:51,364 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:51,501 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:51,734 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:51,949 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:52,214 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:52,386 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:52,602 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:52,775 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:53,036 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:53,217 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:53,480 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:53,673 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:53,876 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:54,058 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:54,130 [INFO]     ✓ STARHEALTH.NS    ₹572.05   MomScore=0.51  6M=+8%  12M=+17%  Sector=Other  ADX=25.6
+2026-12-03 16:05:54,302 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:54,456 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:54,707 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:54,907 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:55,140 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:55,300 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:55,606 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:55,783 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:56,025 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:56,234 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:56,542 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:56,739 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:56,991 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:57,154 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:57,384 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:57,596 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:57,827 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:58,017 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:58,279 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:58,562 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:58,830 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:59,028 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:59,217 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:59,359 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:05:59,605 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:05:59,810 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:00,053 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:00,257 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:00,568 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:00,736 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:00,939 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:01,109 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:01,916 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:02,118 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:02,187 [INFO]     ✓ STYLEBAAZA.NS    ₹551.4    MomScore=1.27  6M=+68%  12M=+82%  Sector=Other  ADX=69.6
+2026-12-03 16:06:02,459 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:02,616 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:02,827 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:03,061 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:03,173 [INFO]     ✓ SUBEXLTD.NS      ₹20.52    MomScore=1.36  6M=+91%  12M=+65%  Sector=Other  ADX=30.5
+2026-12-03 16:06:03,313 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:03,457 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:03,673 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:03,921 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:04,210 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:04,364 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:04,720 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:04,878 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:05,075 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:05,220 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:05,519 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:05,730 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:06,102 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:06,340 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:06,585 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-03 16:06:06,753 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+2026-12-03 16:06:09,001 [INFO]   Batch 46/53 (50 symbols)...
+2026-12-03 16:06:15,029 [INFO]   Batch 47/53 (50 symbols)...
+2026-12-03 16:06:17,664 [INFO]     ✓ SYNCOMF.NS       ₹26.77    MomScore=1.48  6M=+83%  12M=+71%  Sector=Unknown  ADX=58.9
+2026-12-03 16:06:17,963 [INFO]     ✓ TALBROAUTO.NS    ₹421.9    MomScore=0.85  6M=+20%  12M=+52%  Sector=Unknown  ADX=51.7
+2026-12-03 16:06:21,282 [INFO]   Batch 48/53 (50 symbols)...
+2026-12-03 16:06:23,906 [INFO]     ✓ TEXRAIL.NS       ₹122.79   MomScore=0.17  6M=+20%  12M=-4%  Sector=Unknown  ADX=61.6
+2026-12-03 16:06:24,218 [INFO]     ✓ THELEELA.NS      ₹690.0    MomScore=1.98  6M=+63%  12M=+67%  Sector=Unknown  ADX=36.2
+2026-12-03 16:06:24,313 [INFO]     ✓ THOMASCOOK.NS    ₹132.52   MomScore=0.34  6M=+46%  12M=-11%  Sector=Unknown  ADX=76.5
+2026-12-03 16:06:24,722 [INFO]     ✓ TIMETECHNO.NS    ₹211.04   MomScore=0.40  6M=+24%  12M=+5%  Sector=Unknown  ADX=59.0
+2026-12-03 16:06:27,338 [INFO]   Batch 49/53 (50 symbols)...
+2026-12-03 16:06:30,025 [INFO]     ✓ TPLPLASTEH.NS    ₹87.6     MomScore=0.62  6M=+29%  12M=+32%  Sector=Unknown  ADX=29.1
+2026-12-03 16:06:30,343 [INFO]     ✓ TRENT.NS         ₹3445.0   MomScore=0.02  6M=+22%  12M=-20%  Sector=Unknown  ADX=72.1
+2026-12-03 16:06:31,241 [INFO]     ✓ UDS.NS           ₹219.89   MomScore=0.45  6M=+22%  12M=+18%  Sector=Unknown  ADX=25.9
+2026-12-03 16:06:33,419 [INFO]   Batch 50/53 (50 symbols)...
+2026-12-03 16:06:36,215 [INFO]     ✓ UNIONBANK.NS     ₹207.45   MomScore=0.97  6M=+28%  12M=+37%  Sector=Unknown  ADX=72.7
+2026-12-03 16:06:36,286 [INFO]     ✓ UNITDSPR.NS      ₹1450.0   MomScore=0.31  6M=+16%  12M=+1%  Sector=Unknown  ADX=41.6
+2026-12-03 16:06:36,507 [INFO]     ✓ UNOMINDA.NS      ₹1430.0   MomScore=0.58  6M=+32%  12M=+9%  Sector=Unknown  ADX=58.1
+2026-12-03 16:06:36,861 [INFO]     ✓ UTTAMSUGAR.NS    ₹390.05   MomScore=1.21  6M=+71%  12M=+66%  Sector=Unknown  ADX=43.0
+2026-12-03 16:06:39,401 [INFO]   Batch 51/53 (50 symbols)...
+2026-12-03 16:06:45,275 [INFO]   Batch 52/53 (50 symbols)...
+2026-12-03 16:06:48,949 [INFO]     ✓ WELENT.NS        ₹703.4    MomScore=0.87  6M=+36%  12M=+32%  Sector=Unknown  ADX=38.5
+2026-12-03 16:06:49,059 [INFO]     ✓ WELSPUNLIV.NS    ₹291.05   MomScore=2.24  6M=+100%  12M=+118%  Sector=Unknown  ADX=43.0
+2026-12-03 16:06:51,294 [INFO]   Batch 53/53 (41 symbols)...
+2026-12-03 16:06:53,590 [INFO]     ✓ WOCKPHARMA.NS    ₹2381.3   MomScore=1.00  6M=+15%  12M=+86%  Sector=Unknown  ADX=51.2
+2026-12-03 16:06:53,953 [INFO]     ✓ YATHARTH.NS      ₹1146.0   MomScore=1.17  6M=+42%  12M=+48%  Sector=Unknown  ADX=71.9
+2026-12-03 16:06:56,714 [INFO] Stage 1 complete. Momentum candidates: 105
+2026-12-03 16:06:56,715 [INFO] Cross-sectional gate (top 20%): 105 → 21 (threshold: 1.623)
+2026-12-03 16:06:56,715 [INFO] Stage 2: Fundamental filter (ROE, D/E, FCF, MCap/Sales)...
+2026-12-03 16:06:56,738 [INFO]   ✓ ANANDRATHI.NS    score=0.621  mom=2.75  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:57,064 [INFO]   ✓ ANTHEM.NS        score=0.668  mom=1.67  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:57,390 [INFO]   ✓ ATHERENERG.NS    score=0.646  mom=2.89  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:57,714 [INFO]   ✓ AUROPHARMA.NS    score=0.660  mom=1.63  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:58,041 [INFO]   ✓ DIVISLAB.NS      score=0.717  mom=3.43  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:58,368 [INFO]   ✓ FILATEX.NS       score=0.730  mom=2.36  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:58,693 [INFO]   ✓ GLAND.NS         score=0.692  mom=2.20  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:59,021 [INFO]   ✓ KOPRAN.NS        score=0.696  mom=1.65  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:59,347 [INFO]   ✓ MBAPL.NS         score=0.665  mom=3.00  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:59,673 [INFO]   ✓ MCX.NS           score=0.719  mom=1.76  fscore=0.500  FCF=N/A%
+2026-12-03 16:06:59,998 [INFO]   ✓ MMFL.NS          score=0.702  mom=1.66  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:00,329 [INFO]   ✓ NAVINFLUOR.NS    score=0.788  mom=1.93  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:00,659 [INFO]   ✓ NEOGEN.NS        score=0.771  mom=2.04  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:00,987 [INFO]   ✓ PGIL.NS          score=0.711  mom=1.80  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:01,311 [INFO]   ✓ RATNAVEER.NS     score=0.760  mom=3.47  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:01,636 [INFO]   ✓ SBC.NS           score=0.648  mom=4.60  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:01,960 [INFO]   ✓ SHREEJISPG.NS    score=0.680  mom=3.67  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:02,286 [INFO]   ✓ SHYAMMETL.NS     score=0.708  mom=1.79  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:02,614 [INFO]   ✓ SONACOMS.NS      score=0.696  mom=2.35  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:02,939 [INFO]   ✓ THELEELA.NS      score=0.659  mom=1.98  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:03,264 [INFO]   ✓ WELSPUNLIV.NS    score=0.748  mom=2.24  fscore=0.500  FCF=N/A%
+2026-12-03 16:07:03,564 [INFO] Stage 2 complete. 21 passed → top 20
+2026-12-03 16:07:03,568 [INFO] Results written to results/
+2026-12-03 16:07:03,568 [INFO] 
+▶ Public data (insider / bulk deals)...
+2026-12-03 16:07:03,569 [INFO] Initialising public data fetcher...
+2026-12-03 16:07:23,779 [WARNING] NSE session failed — insider/bulk signals unavailable. This is expected on GitHub-hosted runners (NSE blocks their IPs). Use a self-hosted runner for live insider data.
+2026-12-03 16:07:23,779 [INFO] 
+▶ Layer 2: Multibagger DNA scan...
+2026-12-03 16:07:23,779 [INFO] Layer 2 v5: scanning 2641 symbols...
+2026-12-03 16:09:59,951 [INFO] 
+Enriching top 0 with Screener.in...
+2026-12-03 16:09:59,951 [INFO] Enriching 0 candidates with Screener.in data...
+2026-12-03 16:09:59,951 [INFO] Screener enrichment: 0/0 fetched successfully.
+2026-12-03 16:09:59,951 [INFO] Fetching concall signals for top 0...
+2026-12-03 16:09:59,951 [INFO] Layer 2 v5: 0 passed → 0 final
+2026-12-03 16:09:59,951 [INFO] 
+▶ Conviction plays...
+2026-12-03 16:09:59,952 [INFO]   0 conviction plays
+2026-12-03 16:09:59,952 [INFO] 
+▶ Persistence tracker...
+2026-12-03 16:09:59,952 [INFO] ▶ Running scan history tracker...
+2026-12-03 16:09:59,992 [INFO]   Tracker: 0 enriched, 0 watch_now (regime=BULL), 210 total in history
+2026-12-03 16:09:59,996 [INFO] 
+✅ Done — L1:20 L2:0 Conviction:0 WatchNow:0
