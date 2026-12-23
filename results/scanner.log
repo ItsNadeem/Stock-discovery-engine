@@ -194416,3 +194416,892 @@ Enriching top 0 with Screener.in...
 2026-12-22 20:06:39,973 [INFO]   Tracker: 0 enriched, 0 watch_now (regime=NEUTRAL), 210 total in history
 2026-12-22 20:06:39,975 [INFO] 
 ✅ Done — L1:14 L2:0 Conviction:0 WatchNow:0
+2026-12-23 19:37:11,190 [INFO] ╔══════════════════════════════════════════════════════╗
+2026-12-23 19:37:11,190 [INFO] ║  MULTIBAGGER DISCOVERY ENGINE v5                    ║
+2026-12-23 19:37:11,190 [INFO] ║  L1: Momentum  L2: DNA + Concall + Screener        ║
+2026-12-23 19:37:11,190 [INFO] ╚══════════════════════════════════════════════════════╝
+2026-12-23 19:37:11,190 [INFO] 
+▶ Market regime...
+2026-12-23 19:37:12,194 [INFO]   NEUTRAL — Mixed signals. Favour high-conviction setups only. (Smallcap 100 data unavailable — using Nifty 50)
+2026-12-23 19:37:12,194 [INFO] Fetching NSE equity list from NSE archives...
+2026-12-23 19:37:12,408 [INFO] Fetched 2659 NSE symbols
+2026-12-23 19:37:12,409 [INFO] 
+▶ Layer 1: Swing Breakout...
+2026-12-23 19:37:12,409 [INFO] ══════════════════════════════════════════════════════
+2026-12-23 19:37:12,409 [INFO]   MULTIBAGGER DISCOVERY ENGINE v4 — SCAN START
+2026-12-23 19:37:12,409 [INFO]   v4: Volatility-adjusted momentum | Sector filter | Liquidity gate
+2026-12-23 19:37:12,409 [INFO] ══════════════════════════════════════════════════════
+2026-12-23 19:37:12,410 [INFO] Loaded 2659 symbols from cache
+2026-12-23 19:37:12,410 [INFO] Universe: 2659 NSE symbols
+2026-12-23 19:37:12,410 [INFO] Fetching Nifty 50 returns for relative strength calculation...
+2026-12-23 19:37:12,602 [INFO]   Nifty returns loaded: 60 days
+2026-12-23 19:37:12,602 [INFO] Fetching sector momentum (NSE sector indices 3M returns)...
+2026-12-23 19:37:15,859 [INFO]   Sector momentum: {'IT': 13.5, 'Pharma': 16.9, 'Auto': 4.1, 'Metals': -12.3, 'Energy': -3.9, 'FMCG': 6.8, 'Realty': 10.1, 'Infra': 2.2, 'Midcap': -0.0}
+2026-12-23 19:37:15,859 [INFO] Stage 1: Volatility-adjusted momentum scan...
+2026-12-23 19:37:15,859 [INFO]   Batch 1/54 (50 symbols)...
+2026-12-23 19:37:25,808 [INFO]     ✓ AARTIPHARM.NS    ₹1186.0   MomScore=1.40  6M=+75%  12M=+57%  Sector=Pharma  ADX=63.6
+2026-12-23 19:37:33,526 [INFO]     ✓ ACI.NS           ₹565.25   MomScore=0.29  6M=+6%  12M=+16%  Sector=Other  ADX=77.3
+2026-12-23 19:37:36,672 [INFO]   Batch 2/54 (50 symbols)...
+2026-12-23 19:37:59,030 [INFO]   Batch 3/54 (50 symbols)...
+2026-12-23 19:38:03,624 [INFO]     ✓ AJAXENGG.NS      ₹717.25   MomScore=0.58  6M=+26%  12M=+18%  Sector=Other  ADX=44.6
+2026-12-23 19:38:21,560 [INFO]   Batch 4/54 (50 symbols)...
+2026-12-23 19:38:28,663 [INFO]     ✓ ANTHEM.NS        ₹1041.4   MomScore=1.42  6M=+36%  12M=+49%  Sector=Pharma  ADX=45.3
+2026-12-23 19:38:31,545 [INFO]     ✓ APLLTD.NS        ₹1167.3   MomScore=1.37  6M=+52%  12M=+37%  Sector=Pharma  ADX=33.8
+2026-12-23 19:38:32,133 [INFO]     ✓ APOLLOHOSP.NS    ₹9611.5   MomScore=1.12  6M=+14%  12M=+36%  Sector=Pharma  ADX=48.2
+2026-12-23 19:38:36,964 [INFO]     ✓ ARFIN.NS         ₹116.7    MomScore=1.13  6M=+20%  12M=+80%  Sector=Other  ADX=65.4
+2026-12-23 19:38:38,734 [INFO]     ✓ ARIS.NS          ₹210.45   MomScore=1.29  6M=+75%  12M=+68%  Sector=Other  ADX=61.2
+2026-12-23 19:38:42,898 [INFO]   Batch 5/54 (50 symbols)...
+2026-12-23 19:38:48,042 [INFO]     ✓ ARVIND.NS        ₹567.75   MomScore=1.17  6M=+12%  12M=+78%  Sector=FMCG  ADX=26.5
+2026-12-23 19:38:55,462 [INFO]     ✓ ASTRAMICRO.NS    ₹1775.5   MomScore=1.25  6M=+6%  12M=+96%  Sector=IT  ADX=26.9
+2026-12-23 19:38:57,070 [INFO]     ✓ ATHERENERG.NS    ₹2160.0   MomScore=3.51  6M=+125%  12M=+215%  Sector=FMCG  ADX=33.8
+2026-12-23 19:39:01,616 [INFO]   Batch 6/54 (50 symbols)...
+2026-12-23 19:39:12,941 [INFO]     ✓ BAJAJHCARE.NS    ₹477.0    MomScore=0.70  6M=+51%  12M=+17%  Sector=Pharma  ADX=73.7
+2026-12-23 19:39:18,321 [INFO]   Batch 7/54 (50 symbols)...
+2026-12-23 19:39:23,548 [INFO]     ✓ BANKBARODA.NS    ₹290.3    MomScore=0.11  6M=+2%  12M=+5%  Sector=Financial Services  ADX=29.1
+2026-12-23 19:39:25,773 [INFO]     ✓ BBOX.NS          ₹1120.1   MomScore=1.30  6M=+14%  12M=+117%  Sector=IT  ADX=56.6
+2026-12-23 19:39:39,296 [INFO]     ✓ BEML.NS          ₹2442.9   MomScore=0.95  6M=+39%  12M=+42%  Sector=Other  ADX=48.7
+2026-12-23 19:39:44,176 [INFO]   Batch 8/54 (50 symbols)...
+2026-12-23 19:39:58,638 [INFO]   Batch 9/54 (50 symbols)...
+2026-12-23 19:40:04,974 [INFO]     ✓ BOSCHLTD.NS      ₹2736.75  MomScore=1.39  6M=+37%  12M=+51%  Sector=FMCG  ADX=72.0
+2026-12-23 19:40:20,311 [INFO]   Batch 10/54 (50 symbols)...
+2026-12-23 19:40:27,646 [INFO]     ✓ CEMPRO.NS        ₹1411.0   MomScore=0.78  6M=+11%  12M=+72%  Sector=Other  ADX=33.2
+2026-12-23 19:40:29,194 [INFO]     ✓ CENTUM.NS        ₹5393.5   MomScore=1.69  6M=+46%  12M=+135%  Sector=IT  ADX=38.3
+2026-12-23 19:40:32,143 [INFO]     ✓ CHALET.NS        ₹920.3    MomScore=0.26  6M=+12%  12M=+3%  Sector=FMCG  ADX=47.2
+2026-12-23 19:40:37,492 [INFO]     ✓ CIPLA.NS         ₹1513.4   MomScore=0.19  6M=+7%  12M=+1%  Sector=Pharma  ADX=64.2
+2026-12-23 19:40:41,931 [INFO]   Batch 11/54 (50 symbols)...
+2026-12-23 19:41:04,355 [INFO]   Batch 12/54 (50 symbols)...
+2026-12-23 19:41:09,578 [INFO]     ✓ CYIENT.NS        ₹1494.8   MomScore=1.36  6M=+72%  12M=+30%  Sector=Other  ADX=80.9
+2026-12-23 19:41:26,603 [INFO]   Batch 13/54 (50 symbols)...
+2026-12-23 19:41:47,489 [INFO]   Batch 14/54 (50 symbols)...
+2026-12-23 19:42:09,088 [INFO]   Batch 15/54 (50 symbols)...
+2026-12-23 19:42:16,212 [INFO]     ✓ ENRIN.NS         ₹3358.0   MomScore=0.01  6M=-13%  12M=+14%  Sector=Other  ADX=51.4
+2026-12-23 19:42:21,766 [INFO]     ✓ ETERNAL.NS       ₹397.95   MomScore=1.23  6M=+51%  12M=+33%  Sector=FMCG  ADX=53.0
+2026-12-23 19:42:27,513 [INFO]     ✓ FAZE3Q.NS        ₹682.0    MomScore=0.50  6M=+15%  12M=+49%  Sector=FMCG  ADX=52.7
+2026-12-23 19:42:30,785 [INFO]   Batch 16/54 (50 symbols)...
+2026-12-23 19:42:41,453 [INFO]     ✓ FSL.NS           ₹304.9    MomScore=0.16  6M=+25%  12M=-9%  Sector=IT  ADX=29.2
+2026-12-23 19:42:43,122 [INFO]     ✓ GALAPREC.NS      ₹1398.6   MomScore=1.06  6M=+19%  12M=+86%  Sector=Other  ADX=41.5
+2026-12-23 19:42:47,229 [INFO]   Batch 17/54 (50 symbols)...
+2026-12-23 19:43:01,562 [INFO]     ✓ GLENMARK.NS      ₹3330.8   MomScore=2.00  6M=+52%  12M=+68%  Sector=Pharma  ADX=81.5
+2026-12-23 19:43:07,693 [INFO]   Batch 18/54 (50 symbols)...
+2026-12-23 19:43:11,616 [INFO]     ✓ GMMPFAUDLR.NS    ₹1566.5   MomScore=1.60  6M=+90%  12M=+46%  Sector=Other  ADX=49.5
+2026-12-23 19:43:17,478 [INFO]     ✓ GOKEX.NS         ₹923.85   MomScore=0.22  6M=+13%  12M=+12%  Sector=FMCG  ADX=69.2
+2026-12-23 19:43:22,817 [INFO]     ✓ GRANULES.NS      ₹855.3    MomScore=0.99  6M=+10%  12M=+49%  Sector=Pharma  ADX=31.6
+2026-12-23 19:43:24,682 [INFO]     ✓ GREAVESCOT.NS    ₹363.4    MomScore=1.70  6M=+72%  12M=+99%  Sector=Other  ADX=55.9
+2026-12-23 19:43:30,228 [INFO]   Batch 19/54 (50 symbols)...
+2026-12-23 19:43:44,843 [INFO]     ✓ HARSHA.NS        ₹491.3    MomScore=0.63  6M=+13%  12M=+32%  Sector=Other  ADX=33.7
+2026-12-23 19:43:51,235 [INFO]   Batch 20/54 (50 symbols)...
+2026-12-23 19:44:04,418 [INFO]     ✓ HLEGLAS.NS       ₹515.45   MomScore=0.37  6M=+30%  12M=+12%  Sector=Other  ADX=52.2
+2026-12-23 19:44:07,855 [INFO]   Batch 21/54 (50 symbols)...
+2026-12-23 19:44:10,910 [INFO]     ✓ HONASA.NS        ₹569.45   MomScore=2.33  6M=+38%  12M=+119%  Sector=FMCG  ADX=27.1
+2026-12-23 19:44:23,165 [INFO]   Batch 22/54 (50 symbols)...
+2026-12-23 19:44:27,145 [INFO]     ✓ INDGN.NS         ₹712.15   MomScore=1.13  6M=+32%  12M=+36%  Sector=Pharma  ADX=63.8
+2026-12-23 19:44:39,038 [INFO]   Batch 23/54 (50 symbols)...
+2026-12-23 19:44:53,756 [INFO]   Batch 24/54 (50 symbols)...
+2026-12-23 19:45:09,059 [INFO]   Batch 25/54 (50 symbols)...
+2026-12-23 19:45:25,344 [INFO]   Batch 26/54 (50 symbols)...
+2026-12-23 19:45:31,337 [INFO]     ✓ KIRLPNU.NS       ₹745.2    MomScore=0.19  6M=-28%  12M=+44%  Sector=Other  ADX=37.9
+2026-12-23 19:45:40,458 [INFO]   Batch 27/54 (50 symbols)...
+2026-12-23 19:46:01,535 [INFO]   Batch 28/54 (50 symbols)...
+2026-12-23 19:46:22,746 [INFO]   Batch 29/54 (50 symbols)...
+2026-12-23 19:46:31,201 [INFO]     ✓ MANAKALUCO.NS    ₹36.24    MomScore=0.30  6M=-6%  12M=+50%  Sector=Other  ADX=38.3
+2026-12-23 19:46:32,103 [INFO]     ✓ MANAKSTEEL.NS    ₹179.4    MomScore=2.98  6M=+145%  12M=+212%  Sector=Other  ADX=61.3
+2026-12-23 19:46:35,667 [INFO]     ✓ MANKIND.NS       ₹2791.8   MomScore=0.69  6M=+10%  12M=+30%  Sector=Pharma  ADX=39.4
+2026-12-23 19:46:35,987 [INFO]     ✓ MANOMAY.NS       ₹293.15   MomScore=0.98  6M=+55%  12M=+30%  Sector=FMCG  ADX=40.3
+2026-12-23 19:46:38,560 [INFO]     ✓ MARICO.NS        ₹948.45   MomScore=1.06  6M=+17%  12M=+29%  Sector=FMCG  ADX=42.9
+2026-12-23 19:46:44,047 [INFO]   Batch 30/54 (50 symbols)...
+2026-12-23 19:46:50,072 [INFO]     ✓ MEDANTA.NS       ₹1554.2   MomScore=0.90  6M=+21%  12M=+35%  Sector=Pharma  ADX=25.7
+2026-12-23 19:46:54,118 [INFO]     ✓ METROPOLIS.NS    ₹657.65   MomScore=0.97  6M=+22%  12M=+38%  Sector=Pharma  ADX=59.6
+2026-12-23 19:46:54,776 [INFO]     ✓ MGEL.NS          ₹21.03    MomScore=0.81  6M=+34%  12M=+41%  Sector=FMCG  ADX=60.7
+2026-12-23 19:46:57,321 [INFO]     ✓ MINDACORP.NS     ₹815.5    MomScore=0.92  6M=+24%  12M=+38%  Sector=FMCG  ADX=35.8
+2026-12-23 19:46:59,514 [INFO]   Batch 31/54 (50 symbols)...
+2026-12-23 19:47:03,658 [INFO]     ✓ MMFL.NS          ₹698.35   MomScore=1.51  6M=+55%  12M=+97%  Sector=Other  ADX=54.6
+2026-12-23 19:47:09,827 [INFO]     ✓ MOTILALOFS.NS    ₹1299.7   MomScore=1.14  6M=+37%  12M=+55%  Sector=Financial Services  ADX=50.2
+2026-12-23 19:47:14,688 [INFO]   Batch 32/54 (50 symbols)...
+2026-12-23 19:47:25,077 [INFO]     ✓ NAVINFLUOR.NS    ₹11636.0  MomScore=1.99  6M=+54%  12M=+90%  Sector=Other  ADX=67.2
+2026-12-23 19:47:29,983 [INFO]   Batch 33/54 (50 symbols)...
+2026-12-23 19:47:46,109 [INFO]   Batch 34/54 (50 symbols)...
+2026-12-23 19:47:53,983 [INFO]     ✓ NYKAA.NS         ₹382.0    MomScore=1.39  6M=+26%  12M=+52%  Sector=FMCG  ADX=49.8
+2026-12-23 19:48:07,680 [INFO]   Batch 35/54 (50 symbols)...
+2026-12-23 19:48:21,824 [INFO]     ✓ PARADEEP.NS      ₹146.6    MomScore=0.03  6M=+6%  12M=-4%  Sector=Other  ADX=44.7
+2026-12-23 19:48:29,588 [INFO]   Batch 36/54 (50 symbols)...
+2026-12-23 19:48:39,360 [INFO]     ✓ PGIL.NS          ₹1683.3   MomScore=2.01  6M=+80%  12M=+108%  Sector=FMCG  ADX=68.3
+2026-12-23 19:48:50,848 [INFO]   Batch 37/54 (50 symbols)...
+2026-12-23 19:48:55,873 [INFO]     ✓ PPLPHARMA.NS     ₹273.51   MomScore=1.70  6M=+73%  12M=+59%  Sector=Pharma  ADX=41.7
+2026-12-23 19:49:05,140 [INFO]   Batch 38/54 (50 symbols)...
+2026-12-23 19:49:11,779 [INFO]     ✓ QUICKHEAL.NS     ₹272.2    MomScore=0.41  6M=+52%  12M=-1%  Sector=IT  ADX=81.8
+2026-12-23 19:49:21,457 [INFO]   Batch 39/54 (50 symbols)...
+2026-12-23 19:49:32,436 [INFO]     ✓ RKFORGE.NS       ₹882.1    MomScore=1.49  6M=+50%  12M=+70%  Sector=Other  ADX=39.7
+2026-12-23 19:49:35,422 [INFO]   Batch 40/54 (50 symbols)...
+2026-12-23 19:49:38,270 [INFO]     ✓ ROLEXRINGS.NS    ₹193.12   MomScore=0.83  6M=+33%  12M=+46%  Sector=Other  ADX=33.9
+2026-12-23 19:49:50,024 [INFO]   Batch 41/54 (50 symbols)...
+2026-12-23 19:49:59,001 [INFO]     ✓ SAMBHV.NS        ₹184.6    MomScore=1.66  6M=+64%  12M=+94%  Sector=Other  ADX=60.5
+2026-12-23 19:50:07,416 [INFO]     ✓ SBC.NS           ₹78.02    MomScore=4.13  6M=+77%  12M=+176%  Sector=FMCG  ADX=62.0
+2026-12-23 19:50:11,528 [INFO]   Batch 42/54 (50 symbols)...
+2026-12-23 19:50:29,250 [INFO]     ✓ SHALPAINTS.NS    ₹125.01   MomScore=1.88  6M=+132%  12M=+112%  Sector=Other  ADX=87.3
+2026-12-23 19:50:33,779 [INFO]   Batch 43/54 (50 symbols)...
+2026-12-23 19:50:40,060 [INFO]     ✓ SHILPAMED.NS     ₹940.7    MomScore=2.93  6M=+72%  12M=+191%  Sector=Pharma  ADX=33.4
+2026-12-23 19:50:43,383 [INFO]     ✓ SHOPERSTOP.NS    ₹404.85   MomScore=0.06  6M=+13%  12M=-8%  Sector=FMCG  ADX=73.1
+2026-12-23 19:50:55,011 [INFO]   Batch 44/54 (50 symbols)...
+2026-12-23 19:51:04,749 [INFO]     ✓ SOLARA.NS        ₹773.65   MomScore=0.67  6M=+32%  12M=+30%  Sector=Pharma  ADX=43.7
+2026-12-23 19:51:09,531 [INFO]   Batch 45/54 (50 symbols)...
+2026-12-23 19:51:12,199 [INFO]     ✓ SPAL.NS          ₹223.45   MomScore=0.68  6M=+14%  12M=+58%  Sector=FMCG  ADX=73.1
+2026-12-23 19:51:17,200 [INFO]     ✓ SSWL.NS          ₹454.5    MomScore=2.31  6M=+99%  12M=+143%  Sector=FMCG  ADX=46.4
+2026-12-23 19:51:24,986 [INFO]   Batch 46/54 (50 symbols)...
+2026-12-23 19:51:40,423 [INFO]   Batch 47/54 (50 symbols)...
+2026-12-23 19:51:46,315 [INFO]     ✓ SYNCOMF.NS       ₹30.7     MomScore=2.07  6M=+121%  12M=+106%  Sector=Pharma  ADX=58.5
+2026-12-23 19:51:46,762 [INFO]     ✓ SYRMA.NS         ₹1690.2   MomScore=1.73  6M=+27%  12M=+131%  Sector=IT  ADX=43.5
+2026-12-23 19:51:55,047 [INFO]   Batch 48/54 (50 symbols)...
+2026-12-23 19:52:03,842 [INFO]     ✓ THELEELA.NS      ₹778.9    MomScore=2.36  6M=+57%  12M=+97%  Sector=FMCG  ADX=47.6
+2026-12-23 19:52:09,649 [INFO]   Batch 49/54 (50 symbols)...
+2026-12-23 19:52:15,538 [INFO]     ✓ TORNTPHARM.NS    ₹5105.0   MomScore=1.13  6M=+14%  12M=+36%  Sector=Pharma  ADX=49.8
+2026-12-23 19:52:24,658 [INFO]   Batch 50/54 (50 symbols)...
+2026-12-23 19:52:33,838 [INFO]     ✓ UNITEDPOLY.NS    ₹58.62    MomScore=1.71  6M=+76%  12M=+95%  Sector=FMCG  ADX=51.8
+2026-12-23 19:52:35,692 [INFO]     ✓ URBANCO.NS       ₹198.58   MomScore=1.13  6M=+45%  12M=+61%  Sector=IT  ADX=54.6
+2026-12-23 19:52:39,222 [INFO]   Batch 51/54 (50 symbols)...
+2026-12-23 19:53:00,307 [INFO]   Batch 52/54 (50 symbols)...
+2026-12-23 19:53:04,893 [INFO]     ✓ VINEETLAB.NS     ₹38.45    MomScore=0.00  6M=+11%  12M=-10%  Sector=Other  ADX=38.0
+2026-12-23 19:53:16,101 [INFO]     ✓ VSSL.NS          ₹419.7    MomScore=1.27  6M=+52%  12M=+45%  Sector=Other  ADX=45.8
+2026-12-23 19:53:22,282 [INFO]   Batch 53/54 (50 symbols)...
+2026-12-23 19:53:35,597 [INFO]     ✓ XPROINDIA.NS     ₹1337.5   MomScore=0.32  6M=-1%  12M=+36%  Sector=Other  ADX=30.1
+2026-12-23 19:53:37,076 [INFO]     ✓ YATHARTH.NS      ₹1107.7   MomScore=1.20  6M=+30%  12M=+59%  Sector=Pharma  ADX=29.1
+2026-12-23 19:53:43,990 [INFO]   Batch 54/54 (9 symbols)...
+2026-12-23 19:53:50,161 [INFO] Stage 1 complete. Momentum candidates: 73
+2026-12-23 19:53:50,161 [INFO] Cross-sectional gate (top 20%): 73 → 15 (threshold: 1.701)
+2026-12-23 19:53:50,161 [INFO] Stage 2: Fundamental filter (ROE, D/E, FCF, MCap/Sales)...
+2026-12-23 19:53:51,342 [INFO]   ✓ MANAKSTEEL.NS    score=0.781  mom=2.98  fscore=0.607  FCF=2.57%
+2026-12-23 19:53:53,932 [INFO]   ✓ SSWL.NS          score=0.664  mom=2.31  fscore=0.509  FCF=0.09%
+2026-12-23 19:53:55,566 [INFO] Stage 2 complete. 2 passed → top 2
+2026-12-23 19:53:55,567 [INFO] Results written to results/
+2026-12-23 19:53:55,568 [INFO] 
+▶ Public data (insider / bulk deals)...
+2026-12-23 19:53:55,568 [INFO] Initialising public data fetcher...
+2026-12-23 19:54:15,796 [WARNING] NSE session failed — insider/bulk signals unavailable. This is expected on GitHub-hosted runners (NSE blocks their IPs). Use a self-hosted runner for live insider data.
+2026-12-23 19:54:15,797 [INFO] 
+▶ Layer 2: Multibagger DNA scan...
+2026-12-23 19:54:15,797 [INFO] Layer 2 v5: scanning 2659 symbols...
+2026-12-23 19:54:16,964 [INFO]   DNA 20MICRONS.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:54:16,964 [INFO]   [1/2659] ✓ 20MICRONS.NS DNA=0.471(C) P=8/9 anns=0
+2026-12-23 19:54:19,254 [INFO]   DNA 3IINFOLTD.NS: 0.418 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:54:22,000 [INFO]   DNA A2ZINFRA.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:54:23,381 [INFO]   DNA AAATECH.NS: 0.535 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:54:23,382 [INFO]   [11/2659] ✓ AAATECH.NS DNA=0.535(C) P=4/9 anns=0
+2026-12-23 19:54:24,916 [INFO]   DNA AAKASH.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:54:26,527 [INFO]   DNA AAREYDRUGS.NS: 0.495 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:54:26,527 [INFO]   [14/2659] ✓ AAREYDRUGS.NS DNA=0.495(C) P=7/9 anns=0
+2026-12-23 19:54:28,775 [INFO]   DNA AARTECH.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:54:28,775 [INFO]   [17/2659] ✓ AARTECH.NS DNA=0.505(C) P=3/9 anns=0
+2026-12-23 19:54:31,589 [INFO]   DNA AASTHA.NS: 0.484 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:54:31,590 [INFO]   [23/2659] ✓ AASTHA.NS DNA=0.484(C) P=6/9 anns=0
+2026-12-23 19:54:33,375 [INFO]   DNA ABAN.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:54:36,864 [INFO]   DNA ABINFRA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:54:36,864 [INFO]   [33/2659] ✓ ABINFRA.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 19:54:42,418 [INFO]   DNA ACSTECH.NS: 0.390 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:54:48,280 [INFO]   DNA ADROITIND.NS: 0.423 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:54:49,300 [INFO]   DNA ADROITINFO.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:54:49,300 [INFO]   [61/2659] ✓ ADROITINFO.NS DNA=0.487(C) P=7/9 anns=0
+2026-12-23 19:54:50,476 [INFO]   DNA ADSL.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:54:50,476 [INFO]   [62/2659] ✓ ADSL.NS DNA=0.471(C) P=3/9 anns=0
+2026-12-23 19:54:51,982 [INFO]   DNA ADVANCE.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:54:51,982 [INFO]   [64/2659] ✓ ADVANCE.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 19:54:53,069 [INFO]   DNA ADVANIHOTR.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:54:53,069 [INFO]   [65/2659] ✓ ADVANIHOTR.NS DNA=0.478(C) P=5/9 anns=0
+2026-12-23 19:54:54,434 [INFO]   DNA ADVENTHTL.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:54:54,435 [INFO]   [66/2659] ✓ ADVENTHTL.NS DNA=0.471(C) P=7/9 anns=0
+2026-12-23 19:54:57,954 [INFO]   DNA AERONEU.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:54:57,954 [INFO]   [75/2659] ✓ AERONEU.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 19:55:00,909 [INFO]   DNA AFIL.NS: 0.480 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:00,910 [INFO]   [81/2659] ✓ AFIL.NS DNA=0.480(C) P=5/9 anns=0
+2026-12-23 19:55:02,204 [INFO]   DNA AGARIND.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:55:02,204 [INFO]   [83/2659] ✓ AGARIND.NS DNA=0.456(C) P=6/9 anns=0
+2026-12-23 19:55:03,544 [INFO]   DNA AGASTYAEN.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:55:07,069 [INFO]   DNA AIRAN.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:07,069 [INFO]   [100/2659] ✓ AIRAN.NS DNA=0.502(C) P=3/9 anns=0
+2026-12-23 19:55:10,951 [INFO]   DNA AKG.NS: 0.356 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.40 stage=0.85
+2026-12-23 19:55:11,965 [INFO]   DNA AKI.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:55:11,965 [INFO]   [109/2659] ✓ AKI.NS DNA=0.487(C) P=2/9 anns=0
+2026-12-23 19:55:13,182 [INFO]   DNA AKSHOPTFBR.NS: 0.410 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:55:14,344 [INFO]   DNA ALANKIT.NS: 0.392 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:18,541 [INFO]   DNA ALPINETEX.NS: 0.535 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:55:18,541 [INFO]   [131/2659] ✓ ALPINETEX.NS DNA=0.535(C) P=7/9 anns=0
+2026-12-23 19:55:19,789 [INFO]   DNA AMANTA.NS: 0.498 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:55:19,790 [INFO]   [135/2659] ✓ AMANTA.NS DNA=0.498(C) P=7/9 anns=0
+2026-12-23 19:55:20,936 [INFO]   DNA AMBALALSA.NS: 0.406 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.40
+2026-12-23 19:55:26,492 [INFO]   DNA ANNAPURNA.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:27,863 [INFO]   DNA ANNU.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 19:55:29,960 [INFO]   DNA ANUHPHR.NS: 0.519 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:55:29,961 [INFO]   [162/2659] ✓ ANUHPHR.NS DNA=0.519(C) P=4/9 anns=0
+2026-12-23 19:55:33,644 [INFO]   DNA APTECHT.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:55:33,644 [INFO]   [178/2659] ✓ APTECHT.NS DNA=0.471(C) P=7/9 anns=0
+2026-12-23 19:55:34,632 [INFO]   DNA AQYLON.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:55:34,632 [INFO]   [180/2659] ✓ AQYLON.NS DNA=0.502(C) P=6/9 anns=0
+2026-12-23 19:55:45,020 [INFO]   DNA ASHIMASYN.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:45,021 [INFO]   [217/2659] ✓ ASHIMASYN.NS DNA=0.502(C) P=3/9 anns=0
+2026-12-23 19:55:46,206 [INFO]   DNA ASHOKAMET.NS: 0.472 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:55:46,206 [INFO]   [219/2659] ✓ ASHOKAMET.NS DNA=0.472(C) P=4/9 anns=0
+2026-12-23 19:55:51,348 [INFO]   DNA ATALREAL.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:55:51,349 [INFO]   [237/2659] ✓ ATALREAL.NS DNA=0.528(C) P=2/9 anns=0
+2026-12-23 19:55:52,857 [INFO]   DNA ATL.NS: 0.483 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:55:52,858 [INFO]   [241/2659] ✓ ATL.NS DNA=0.483(C) P=5/9 anns=0
+2026-12-23 19:55:53,849 [INFO]   DNA ATLANTAA.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:55:53,849 [INFO]   [242/2659] ✓ ATLANTAA.NS DNA=0.502(C) P=3/9 anns=0
+2026-12-23 19:55:59,937 [INFO]   DNA AUTOIND.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:55:59,937 [INFO]   [257/2659] ✓ AUTOIND.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 19:56:04,408 [INFO]   DNA AXITA.NS: 0.440 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:56:06,123 [INFO]   DNA AZADIND.NS: 0.418 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:56:07,586 [INFO]   DNA BAIDFIN.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:56:07,586 [INFO]   [282/2659] ✓ BAIDFIN.NS DNA=0.520(C) P=3/9 anns=0
+2026-12-23 19:56:11,580 [INFO]   DNA BALAJEE.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:56:11,580 [INFO]   [296/2659] ✓ BALAJEE.NS DNA=0.502(C) P=2/9 anns=0
+2026-12-23 19:56:13,032 [INFO]   DNA BALAXI.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:56:14,040 [INFO]   DNA BALKRISHNA.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:56:14,041 [INFO]   [300/2659] ✓ BALKRISHNA.NS DNA=0.520(C) P=5/9 anns=0
+2026-12-23 19:56:20,307 [INFO]   DNA BASML.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:56:22,964 [INFO]   DNA BCLIND.NS: 0.486 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:56:22,964 [INFO]   [326/2659] ✓ BCLIND.NS DNA=0.486(C) P=7/9 anns=0
+2026-12-23 19:56:24,383 [INFO]   DNA BCSSL.NS: 0.408 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:56:25,493 [INFO]   DNA BEARDSELL.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:56:25,494 [INFO]   [331/2659] ✓ BEARDSELL.NS DNA=0.505(C) P=8/9 anns=0
+2026-12-23 19:56:28,930 [INFO]   DNA BESTAGRO.NS: 0.465 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:56:28,931 [INFO]   [344/2659] ✓ BESTAGRO.NS DNA=0.465(C) P=5/9 anns=0
+2026-12-23 19:56:32,853 [INFO]   DNA BHAGYANGR.NS: 0.522 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:56:32,853 [INFO]   [351/2659] ✓ BHAGYANGR.NS DNA=0.522(C) P=9/9 anns=0
+2026-12-23 19:56:36,095 [INFO]   DNA BI.NS: 0.447 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 19:56:37,301 [INFO]   DNA BIGBLOC.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:56:37,301 [INFO]   [363/2659] ✓ BIGBLOC.NS DNA=0.463(C) P=6/9 anns=0
+2026-12-23 19:56:39,609 [INFO]   DNA BIRLACABLE.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:56:39,610 [INFO]   [370/2659] ✓ BIRLACABLE.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 19:56:41,220 [INFO]   DNA BIRLAPREC.NS: 0.399 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 19:56:46,420 [INFO]   DNA BMWVENTLTD.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:56:46,421 [INFO]   [394/2659] ✓ BMWVENTLTD.NS DNA=0.489(C) P=7/9 anns=0
+2026-12-23 19:56:50,704 [INFO]   DNA BORANA.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:56:50,704 [INFO]   [403/2659] ✓ BORANA.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 19:56:53,182 [INFO]   DNA BPL.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:56:53,182 [INFO]   [410/2659] ✓ BPL.NS DNA=0.469(C) P=1/9 anns=0
+2026-12-23 19:56:56,010 [INFO]   DNA BROOKS.NS: 0.479 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:56:56,010 [INFO]   [420/2659] ✓ BROOKS.NS DNA=0.479(C) P=5/9 anns=0
+2026-12-23 19:56:57,664 [INFO]   DNA BTML.NS: 0.472 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:56:57,664 [INFO]   [425/2659] ✓ BTML.NS DNA=0.472(C) P=3/9 anns=0
+2026-12-23 19:56:59,717 [INFO]   DNA BYKE.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:56:59,717 [INFO]   [431/2659] ✓ BYKE.NS DNA=0.487(C) P=9/9 anns=0
+2026-12-23 19:57:00,671 [INFO]   DNA CALSOFT.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:57:00,672 [INFO]   [432/2659] ✓ CALSOFT.NS DNA=0.487(C) P=5/9 anns=0
+2026-12-23 19:57:07,358 [INFO]   DNA CCCL.NS: 0.473 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:07,358 [INFO]   [452/2659] ✓ CCCL.NS DNA=0.473(C) P=6/9 anns=0
+2026-12-23 19:57:10,678 [INFO]   DNA CENTEXT.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:57:13,015 [INFO]   DNA CEWATER.NS: 0.480 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:57:13,015 [INFO]   [470/2659] ✓ CEWATER.NS DNA=0.480(C) P=2/9 anns=0
+2026-12-23 19:57:15,905 [INFO]   DNA CHEMCON.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:15,905 [INFO]   [479/2659] ✓ CHEMCON.NS DNA=0.489(C) P=5/9 anns=0
+2026-12-23 19:57:18,723 [INFO]   DNA CIFL.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:18,724 [INFO]   [489/2659] ✓ CIFL.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 19:57:24,507 [INFO]   DNA COASTCORP.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:57:24,508 [INFO]   [504/2659] ✓ COASTCORP.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 19:57:25,916 [INFO]   DNA COFFEEDAY.NS: 0.394 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:28,206 [INFO]   DNA COMSYN.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:28,207 [INFO]   [514/2659] ✓ COMSYN.NS DNA=0.478(C) P=7/9 anns=0
+2026-12-23 19:57:31,712 [INFO]   DNA COUNCODOS.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:57:31,712 [INFO]   [526/2659] ✓ COUNCODOS.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 19:57:36,913 [INFO]   DNA CSM.NS: 0.543 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 19:57:36,914 [INFO]   [546/2659] ✓ CSM.NS DNA=0.543(C) P=6/9 anns=0
+2026-12-23 19:57:38,395 [INFO]   DNA CUBEXTUB.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:57:38,396 [INFO]   [549/2659] ✓ CUBEXTUB.NS DNA=0.454(C) P=4/9 anns=0
+2026-12-23 19:57:41,686 [INFO]   DNA CYBERTECH.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:57:41,686 [INFO]   [554/2659] ✓ CYBERTECH.NS DNA=0.469(C) P=4/9 anns=0
+2026-12-23 19:57:47,490 [INFO]   DNA DCI.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:47,491 [INFO]   [575/2659] ✓ DCI.NS DNA=0.478(C) P=4/9 anns=0
+2026-12-23 19:57:49,141 [INFO]   DNA DCMSIL.NS: 0.450 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:49,141 [INFO]   [580/2659] ✓ DCMSIL.NS DNA=0.450(C) P=3/9 anns=0
+2026-12-23 19:57:50,134 [INFO]   DNA DCMSRIND.NS: 0.465 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:50,135 [INFO]   [581/2659] ✓ DCMSRIND.NS DNA=0.465(C) P=7/9 anns=0
+2026-12-23 19:57:54,907 [INFO]   DNA DENTA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:57:54,907 [INFO]   [599/2659] ✓ DENTA.NS DNA=0.463(C) P=6/9 anns=0
+2026-12-23 19:57:56,037 [INFO]   DNA DEVIT.NS: 0.535 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:57:56,038 [INFO]   [600/2659] ✓ DEVIT.NS DNA=0.535(C) P=4/9 anns=0
+2026-12-23 19:57:58,535 [INFO]   DNA DEVX.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:57:58,536 [INFO]   [601/2659] ✓ DEVX.NS DNA=0.502(C) P=9/9 anns=0
+2026-12-23 19:57:59,621 [INFO]   DNA DGCONTENT.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:57:59,621 [INFO]   [603/2659] ✓ DGCONTENT.NS DNA=0.505(C) P=7/9 anns=0
+2026-12-23 19:58:04,195 [INFO]   DNA DIGISPICE.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:04,195 [INFO]   [620/2659] ✓ DIGISPICE.NS DNA=0.487(C) P=7/9 anns=0
+2026-12-23 19:58:06,687 [INFO]   DNA DJML.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:06,688 [INFO]   [628/2659] ✓ DJML.NS DNA=0.487(C) P=3/9 anns=0
+2026-12-23 19:58:08,253 [INFO]   DNA DMCC.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:58:08,253 [INFO]   [632/2659] ✓ DMCC.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 19:58:10,165 [INFO]   DNA DOLLEX.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:10,165 [INFO]   [637/2659] ✓ DOLLEX.NS DNA=0.469(C) P=4/9 anns=0
+2026-12-23 19:58:12,096 [INFO]   DNA DPSCLTD.NS: 0.427 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:58:13,098 [INFO]   DNA DPWIRES.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:13,098 [INFO]   [643/2659] ✓ DPWIRES.NS DNA=0.487(C) P=6/9 anns=0
+2026-12-23 19:58:14,130 [INFO]   DNA DRCSYSTEMS.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:58:14,130 [INFO]   [644/2659] ✓ DRCSYSTEMS.NS DNA=0.520(C) P=5/9 anns=0
+2026-12-23 19:58:15,171 [INFO]   DNA DREAMFOLKS.NS: 0.513 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:15,172 [INFO]   [645/2659] ✓ DREAMFOLKS.NS DNA=0.513(C) P=4/9 anns=0
+2026-12-23 19:58:16,573 [INFO]   DNA DSFCL.NS: 0.474 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:16,573 [INFO]   [648/2659] ✓ DSFCL.NS DNA=0.474(C) P=4/9 anns=0
+2026-12-23 19:58:22,240 [INFO]   DNA EBIX.NS: 0.449 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:58:23,719 [INFO]   DNA ECOSMOBLTY.NS: 0.473 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:58:23,719 [INFO]   [666/2659] ✓ ECOSMOBLTY.NS DNA=0.473(C) P=6/9 anns=0
+2026-12-23 19:58:27,209 [INFO]   DNA EKI.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 19:58:29,903 [INFO]   DNA ELGIRUBCO.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:30,919 [INFO]   DNA ELIN.NS: 0.474 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:30,919 [INFO]   [688/2659] ✓ ELIN.NS DNA=0.474(C) P=6/9 anns=0
+2026-12-23 19:58:32,600 [INFO]   DNA EMAMIPAP.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:58:32,601 [INFO]   [692/2659] ✓ EMAMIPAP.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 19:58:38,680 [INFO]   DNA ENNATURE.NS: 0.372 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 19:58:42,755 [INFO]   DNA ESSARSHPNG.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:42,755 [INFO]   [725/2659] ✓ ESSARSHPNG.NS DNA=0.487(C) P=2/9 anns=0
+2026-12-23 19:58:43,976 [INFO]   DNA ESTER.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:58:43,976 [INFO]   [727/2659] ✓ ESTER.NS DNA=0.504(C) P=4/9 anns=0
+2026-12-23 19:58:47,006 [INFO]   DNA EXCELSOFT.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:58:47,006 [INFO]   [738/2659] ✓ EXCELSOFT.NS DNA=0.471(C) P=6/9 anns=0
+2026-12-23 19:58:48,659 [INFO]   DNA EXXARO.NS: 0.513 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:58:48,660 [INFO]   [742/2659] ✓ EXXARO.NS DNA=0.513(C) P=6/9 anns=0
+2026-12-23 19:58:49,587 [INFO]   DNA FABTECH.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:58:49,587 [INFO]   [743/2659] ✓ FABTECH.NS DNA=0.504(C) P=5/9 anns=0
+2026-12-23 19:58:59,011 [INFO]   DNA FMNL.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:58:59,011 [INFO]   [774/2659] ✓ FMNL.NS DNA=0.520(C) P=7/9 anns=0
+2026-12-23 19:58:59,870 [INFO]   DNA FOCUS.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:01,105 [INFO]   DNA FOODSIN.NS: 0.435 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:06,719 [INFO]   DNA GANESHBE.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:06,720 [INFO]   [797/2659] ✓ GANESHBE.NS DNA=0.456(C) P=7/9 anns=0
+2026-12-23 19:59:07,632 [INFO]   DNA GANESHCP.NS: 0.513 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:59:07,632 [INFO]   [798/2659] ✓ GANESHCP.NS DNA=0.513(C) P=6/9 anns=0
+2026-12-23 19:59:11,846 [INFO]   DNA GAUDIUMIVF.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:11,847 [INFO]   [807/2659] ✓ GAUDIUMIVF.NS DNA=0.504(C) P=5/9 anns=0
+2026-12-23 19:59:13,061 [INFO]   DNA GAYAPROJ.NS: 0.450 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:13,061 [INFO]   [809/2659] ✓ GAYAPROJ.NS DNA=0.450(C) P=5/9 anns=0
+2026-12-23 19:59:14,386 [INFO]   DNA GEEKAYWIRE.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:15,209 [INFO]   DNA GEMAROMA.NS: 0.483 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:15,209 [INFO]   [813/2659] ✓ GEMAROMA.NS DNA=0.483(C) P=7/9 anns=0
+2026-12-23 19:59:16,209 [INFO]   DNA GENCON.NS: 0.546 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:59:16,209 [INFO]   [814/2659] ✓ GENCON.NS DNA=0.546(C) P=6/9 anns=0
+2026-12-23 19:59:17,342 [INFO]   DNA GENSOL.NS: 0.502 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 19:59:17,342 [INFO]   [816/2659] ✓ GENSOL.NS DNA=0.502(C) P=6/9 anns=0
+2026-12-23 19:59:20,061 [INFO]   DNA GICHSGFIN.NS: 0.343 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:21,089 [INFO]   DNA GICL.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:22,773 [INFO]   DNA GINNIFILA.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:22,774 [INFO]   [830/2659] ✓ GINNIFILA.NS DNA=0.502(C) P=9/9 anns=0
+2026-12-23 19:59:27,277 [INFO]   DNA GLOBECIVIL.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:27,278 [INFO]   [845/2659] ✓ GLOBECIVIL.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 19:59:28,564 [INFO]   DNA GLOTTIS.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:28,564 [INFO]   [848/2659] ✓ GLOTTIS.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 19:59:35,130 [INFO]   DNA GOKUL.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:35,131 [INFO]   [868/2659] ✓ GOKUL.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 19:59:36,608 [INFO]   DNA GOLDTECH.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:36,609 [INFO]   [872/2659] ✓ GOLDTECH.NS DNA=0.502(C) P=2/9 anns=0
+2026-12-23 19:59:38,221 [INFO]   DNA GOYALALUM.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:59:38,222 [INFO]   [876/2659] ✓ GOYALALUM.NS DNA=0.505(C) P=3/9 anns=0
+2026-12-23 19:59:46,483 [INFO]   DNA GSLSU.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:59:46,484 [INFO]   [903/2659] ✓ GSLSU.NS DNA=0.505(C) P=5/9 anns=0
+2026-12-23 19:59:47,790 [INFO]   DNA GSS.NS: 0.397 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.40 stage=0.85
+2026-12-23 19:59:48,824 [INFO]   DNA GTL.NS: 0.395 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:59:49,866 [INFO]   DNA GTPL.NS: 0.498 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 19:59:49,866 [INFO]   [910/2659] ✓ GTPL.NS DNA=0.498(C) P=5/9 anns=0
+2026-12-23 19:59:52,721 [INFO]   DNA GULFPETRO.NS: 0.451 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 19:59:52,721 [INFO]   [919/2659] ✓ GULFPETRO.NS DNA=0.451(C) P=7/9 anns=0
+2026-12-23 19:59:54,430 [INFO]   DNA GVPTECH.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 19:59:57,295 [INFO]   DNA HARDWYN.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 19:59:57,295 [INFO]   [933/2659] ✓ HARDWYN.NS DNA=0.463(C) P=8/9 anns=0
+2026-12-23 19:59:59,935 [INFO]   DNA HAZOOR.NS: 0.434 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:00:02,214 [INFO]   DNA HCL-INSYS.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:00:02,214 [INFO]   [949/2659] ✓ HCL-INSYS.NS DNA=0.469(C) P=2/9 anns=0
+2026-12-23 20:00:08,054 [INFO]   DNA HERANBA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:08,054 [INFO]   [964/2659] ✓ HERANBA.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:00:10,063 [INFO]   DNA HEXAGON.NS: 0.498 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:10,063 [INFO]   [969/2659] ✓ HEXAGON.NS DNA=0.498(C) P=5/9 anns=0
+2026-12-23 20:00:13,035 [INFO]   DNA HILINFRA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:13,035 [INFO]   [977/2659] ✓ HILINFRA.NS DNA=0.463(C) P=5/9 anns=0
+2026-12-23 20:00:14,148 [INFO]   DNA HILTON.NS: 0.395 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:00:16,375 [INFO]   DNA HINDCON.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:00:19,761 [INFO]   DNA HLVLTD.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:00:19,761 [INFO]   [995/2659] ✓ HLVLTD.NS DNA=0.528(C) P=6/9 anns=0
+2026-12-23 20:00:21,988 [INFO]   DNA HMVL.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:21,988 [INFO]   [998/2659] ✓ HMVL.NS DNA=0.463(C) P=5/9 anns=0
+2026-12-23 20:00:25,859 [INFO]   DNA HPAL.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:00:25,859 [INFO]   [1005/2659] ✓ HPAL.NS DNA=0.487(C) P=7/9 anns=0
+2026-12-23 20:00:34,126 [INFO]   DNA IGCL.NS: 0.507 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:00:34,126 [INFO]   [1036/2659] ✓ IGCL.NS DNA=0.507(C) P=6/9 anns=0
+2026-12-23 20:00:37,262 [INFO]   DNA IL&FSENGG.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:37,263 [INFO]   [1047/2659] ✓ IL&FSENGG.NS DNA=0.463(C) P=6/9 anns=0
+2026-12-23 20:00:45,638 [INFO]   DNA INDOFARM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:00:45,638 [INFO]   [1073/2659] ✓ INDOFARM.NS DNA=0.463(C) P=8/9 anns=0
+2026-12-23 20:00:48,055 [INFO]   DNA INDOWIND.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:00:48,055 [INFO]   [1081/2659] ✓ INDOWIND.NS DNA=0.487(C) P=5/9 anns=0
+2026-12-23 20:00:55,908 [INFO]   DNA INTENTECH.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:01:03,478 [INFO]   DNA IVC.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:01:03,478 [INFO]   [1134/2659] ✓ IVC.NS DNA=0.469(C) P=7/9 anns=0
+2026-12-23 20:01:04,683 [INFO]   DNA IWP.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:01:07,644 [INFO]   DNA JAIPURKURT.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:01:08,961 [INFO]   DNA JARO.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:01:08,962 [INFO]   [1147/2659] ✓ JARO.NS DNA=0.504(C) P=5/9 anns=0
+2026-12-23 20:01:13,314 [INFO]   DNA JETFREIGHT.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:01:13,315 [INFO]   [1156/2659] ✓ JETFREIGHT.NS DNA=0.487(C) P=5/9 anns=0
+2026-12-23 20:01:14,505 [INFO]   DNA JHS.NS: 0.502 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:01:14,505 [INFO]   [1158/2659] ✓ JHS.NS DNA=0.502(C) P=3/9 anns=0
+2026-12-23 20:01:18,384 [INFO]   DNA JKIPL.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:18,384 [INFO]   [1171/2659] ✓ JKIPL.NS DNA=0.487(C) P=5/9 anns=0
+2026-12-23 20:01:22,515 [INFO]   DNA JSIPL.NS: 0.434 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:01:32,528 [INFO]   DNA KAMATHOTEL.NS: 0.513 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:01:32,528 [INFO]   [1218/2659] ✓ KAMATHOTEL.NS DNA=0.513(C) P=7/9 anns=0
+2026-12-23 20:01:36,875 [INFO]   DNA KAVDEFENCE.NS: 0.517 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:01:36,875 [INFO]   [1233/2659] ✓ KAVDEFENCE.NS DNA=0.517(C) P=2/9 anns=0
+2026-12-23 20:01:38,803 [INFO]   DNA KCPSUGIND.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:41,270 [INFO]   DNA KELLTONTEC.NS: 0.427 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:01:42,655 [INFO]   DNA KESORAMIND.NS: 0.507 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:42,656 [INFO]   [1247/2659] ✓ KESORAMIND.NS DNA=0.507(C) P=3/9 anns=0
+2026-12-23 20:01:44,180 [INFO]   DNA KHADIM.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:44,180 [INFO]   [1250/2659] ✓ KHADIM.NS DNA=0.528(C) P=5/9 anns=0
+2026-12-23 20:01:46,601 [INFO]   DNA KHAICHEM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:01:46,602 [INFO]   [1251/2659] ✓ KHAICHEM.NS DNA=0.463(C) P=8/9 anns=0
+2026-12-23 20:01:48,410 [INFO]   DNA KILITCH.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:01:48,410 [INFO]   [1256/2659] ✓ KILITCH.NS DNA=0.504(C) P=2/9 anns=0
+2026-12-23 20:01:53,192 [INFO]   DNA KMSUGAR.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:53,192 [INFO]   [1274/2659] ✓ KMSUGAR.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 20:01:54,893 [INFO]   DNA KOHINOOR.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:01:54,893 [INFO]   [1278/2659] ✓ KOHINOOR.NS DNA=0.487(C) P=3/9 anns=0
+2026-12-23 20:01:56,885 [INFO]   DNA KOTARISUG.NS: 0.440 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:01:57,774 [INFO]   DNA KOTHARIPET.NS: 0.386 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:01:59,292 [INFO]   DNA KOTYARK.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:01:59,293 [INFO]   [1287/2659] ✓ KOTYARK.NS DNA=0.454(C) P=6/9 anns=0
+2026-12-23 20:02:05,859 [INFO]   DNA KRONOX.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:05,859 [INFO]   [1306/2659] ✓ KRONOX.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:02:08,983 [INFO]   DNA KSOLVES.NS: 0.445 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:10,564 [INFO]   DNA KUANTUM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:10,565 [INFO]   [1319/2659] ✓ KUANTUM.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:02:12,221 [INFO]   DNA LAGNAM.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:14,501 [INFO]   DNA LAMBODHARA.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:02:14,501 [INFO]   [1330/2659] ✓ LAMBODHARA.NS DNA=0.520(C) P=9/9 anns=0
+2026-12-23 20:02:15,382 [INFO]   DNA LANCER.NS: 0.425 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:02:16,262 [INFO]   DNA LANCORHOL.NS: 0.495 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:16,262 [INFO]   [1332/2659] ✓ LANCORHOL.NS DNA=0.495(C) P=6/9 anns=0
+2026-12-23 20:02:18,483 [INFO]   DNA LATTEYS.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:02:20,292 [INFO]   DNA LAXMIINDIA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:20,293 [INFO]   [1342/2659] ✓ LAXMIINDIA.NS DNA=0.463(C) P=7/9 anns=0
+2026-12-23 20:02:22,483 [INFO]   DNA LEMERITE.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:26,720 [INFO]   DNA LIBAS.NS: 0.371 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.40 stage=0.85
+2026-12-23 20:02:27,699 [INFO]   DNA LIBERTSHOE.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:27,700 [INFO]   [1357/2659] ✓ LIBERTSHOE.NS DNA=0.502(C) P=6/9 anns=0
+2026-12-23 20:02:29,101 [INFO]   DNA LIKHITHA.NS: 0.486 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:29,101 [INFO]   [1360/2659] ✓ LIKHITHA.NS DNA=0.486(C) P=3/9 anns=0
+2026-12-23 20:02:30,015 [INFO]   DNA LINC.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:02:30,015 [INFO]   [1361/2659] ✓ LINC.NS DNA=0.504(C) P=7/9 anns=0
+2026-12-23 20:02:32,745 [INFO]   DNA LOKESHMACH.NS: 0.430 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:38,665 [INFO]   DNA MAANALU.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:38,665 [INFO]   [1392/2659] ✓ MAANALU.NS DNA=0.489(C) P=6/9 anns=0
+2026-12-23 20:02:40,143 [INFO]   DNA MADHAVIPL.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:02:41,187 [INFO]   DNA MADHUCON.NS: 0.472 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:02:41,187 [INFO]   [1396/2659] ✓ MADHUCON.NS DNA=0.472(C) P=4/9 anns=0
+2026-12-23 20:02:42,431 [INFO]   DNA MAGADSUGAR.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:42,431 [INFO]   [1399/2659] ✓ MAGADSUGAR.NS DNA=0.478(C) P=4/9 anns=0
+2026-12-23 20:02:46,166 [INFO]   DNA MAHEPC.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:46,167 [INFO]   [1405/2659] ✓ MAHEPC.NS DNA=0.454(C) P=6/9 anns=0
+2026-12-23 20:02:49,757 [INFO]   DNA MANAKALUCO.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:49,757 [INFO]   [1416/2659] ✓ MANAKALUCO.NS DNA=0.487(C) P=6/9 anns=0
+2026-12-23 20:02:50,920 [INFO]   DNA MANAKSIA.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:50,920 [INFO]   [1418/2659] ✓ MANAKSIA.NS DNA=0.489(C) P=3/9 anns=0
+2026-12-23 20:02:52,704 [INFO]   DNA MANBA.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:52,705 [INFO]   [1422/2659] ✓ MANBA.NS DNA=0.489(C) P=3/9 anns=0
+2026-12-23 20:02:53,731 [INFO]   DNA MANCREDIT.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:53,732 [INFO]   [1423/2659] ✓ MANCREDIT.NS DNA=0.463(C) P=2/9 anns=0
+2026-12-23 20:02:56,264 [INFO]   DNA MANOMAY.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:02:56,264 [INFO]   [1431/2659] ✓ MANOMAY.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 20:02:59,338 [INFO]   DNA MARKOLINES.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:02:59,338 [INFO]   [1441/2659] ✓ MARKOLINES.NS DNA=0.487(C) P=8/9 anns=0
+2026-12-23 20:03:02,091 [INFO]   DNA MATANGI.NS: 0.449 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:03:04,842 [INFO]   DNA MAWANASUG.NS: 0.445 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:06,768 [INFO]   DNA MAZDA.NS: 0.430 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:08,842 [INFO]   DNA MBLINFRA.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:03:08,843 [INFO]   [1461/2659] ✓ MBLINFRA.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 20:03:09,928 [INFO]   DNA MCL.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:03:10,853 [INFO]   DNA MCLEODRUSS.NS: 0.392 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:03:13,264 [INFO]   DNA MEDICO.NS: 0.561 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:03:13,265 [INFO]   [1471/2659] ✓ MEDICO.NS DNA=0.561(C) P=7/9 anns=0
+2026-12-23 20:03:14,749 [INFO]   DNA MEHTAHITEC.NS: 0.331 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:03:15,800 [INFO]   DNA MEIL.NS: 0.483 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:15,800 [INFO]   [1476/2659] ✓ MEIL.NS DNA=0.483(C) P=4/9 anns=0
+2026-12-23 20:03:17,885 [INFO]   DNA MERCURYEV.NS: 0.445 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:19,909 [INFO]   DNA MGEL.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:19,909 [INFO]   [1488/2659] ✓ MGEL.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:03:25,118 [INFO]   DNA MIRZAINT.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:25,118 [INFO]   [1501/2659] ✓ MIRZAINT.NS DNA=0.504(C) P=4/9 anns=0
+2026-12-23 20:03:26,076 [INFO]   DNA MITSU.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:03:27,773 [INFO]   DNA MLKFOOD.NS: 0.447 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:03:31,629 [INFO]   DNA MOKSH.NS: 0.458 (C) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:03:31,630 [INFO]   [1521/2659] ✓ MOKSH.NS DNA=0.458(C) P=5/9 anns=0
+2026-12-23 20:03:32,991 [INFO]   DNA MOLDTECH.NS: 0.430 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:34,053 [INFO]   DNA MOMSBELIEF.NS: 0.423 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:03:36,089 [INFO]   DNA MONTEIL.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:03:36,089 [INFO]   [1532/2659] ✓ MONTEIL.NS DNA=0.520(C) P=4/9 anns=0
+2026-12-23 20:03:43,463 [INFO]   DNA MUFTI.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:43,463 [INFO]   [1555/2659] ✓ MUFTI.NS DNA=0.504(C) P=7/9 anns=0
+2026-12-23 20:03:44,933 [INFO]   DNA MUKKA.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:44,933 [INFO]   [1558/2659] ✓ MUKKA.NS DNA=0.478(C) P=2/9 anns=0
+2026-12-23 20:03:47,758 [INFO]   DNA MVGJL.NS: 0.519 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:03:47,758 [INFO]   [1567/2659] ✓ MVGJL.NS DNA=0.519(C) P=6/9 anns=0
+2026-12-23 20:03:50,780 [INFO]   DNA NARMADA.NS: 0.472 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:03:50,781 [INFO]   [1578/2659] ✓ NARMADA.NS DNA=0.472(C) P=5/9 anns=0
+2026-12-23 20:03:54,937 [INFO]   DNA NCLIND.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:54,937 [INFO]   [1594/2659] ✓ NCLIND.NS DNA=0.456(C) P=8/9 anns=0
+2026-12-23 20:03:56,329 [INFO]   DNA NDLVENTURE.NS: 0.513 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:03:56,329 [INFO]   [1597/2659] ✓ NDLVENTURE.NS DNA=0.513(C) P=3/9 anns=0
+2026-12-23 20:03:57,414 [INFO]   DNA NDTV.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:03:57,414 [INFO]   [1599/2659] ✓ NDTV.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:04:00,139 [INFO]   DNA NECCLTD.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:00,140 [INFO]   [1601/2659] ✓ NECCLTD.NS DNA=0.487(C) P=2/9 anns=0
+2026-12-23 20:04:01,157 [INFO]   DNA NECLIFE.NS: 0.495 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:01,157 [INFO]   [1602/2659] ✓ NECLIFE.NS DNA=0.495(C) P=3/9 anns=0
+2026-12-23 20:04:05,218 [INFO]   DNA NGIL.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:04:05,219 [INFO]   [1616/2659] ✓ NGIL.NS DNA=0.487(C) P=8/9 anns=0
+2026-12-23 20:04:08,920 [INFO]   DNA NILAINFRA.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:08,920 [INFO]   [1626/2659] ✓ NILAINFRA.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 20:04:09,751 [INFO]   DNA NILASPACES.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:09,751 [INFO]   [1627/2659] ✓ NILASPACES.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 20:04:13,613 [INFO]   DNA NITYAS.NS: 0.447 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:04:16,463 [INFO]   DNA NOVAAGRI.NS: 0.480 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:16,463 [INFO]   [1649/2659] ✓ NOVAAGRI.NS DNA=0.480(C) P=6/9 anns=0
+2026-12-23 20:04:22,803 [INFO]   DNA OCCLLTD.NS: 0.450 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:22,803 [INFO]   [1667/2659] ✓ OCCLLTD.NS DNA=0.450(C) P=7/9 anns=0
+2026-12-23 20:04:24,621 [INFO]   DNA OILCOUNTUB.NS: 0.451 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:24,621 [INFO]   [1672/2659] ✓ OILCOUNTUB.NS DNA=0.451(C) P=2/9 anns=0
+2026-12-23 20:04:26,340 [INFO]   DNA OMAXAUTO.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:26,340 [INFO]   [1676/2659] ✓ OMAXAUTO.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:04:27,424 [INFO]   DNA OMFREIGHT.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:27,424 [INFO]   [1678/2659] ✓ OMFREIGHT.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 20:04:28,338 [INFO]   DNA OMINFRAL.NS: 0.483 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:28,338 [INFO]   [1679/2659] ✓ OMINFRAL.NS DNA=0.483(C) P=4/9 anns=0
+2026-12-23 20:04:29,510 [INFO]   DNA OMPOWER.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:29,511 [INFO]   [1681/2659] ✓ OMPOWER.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 20:04:31,460 [INFO]   DNA ONIDA.NS: 0.401 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:32,537 [INFO]   DNA ONMOBILE.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:32,537 [INFO]   [1689/2659] ✓ ONMOBILE.NS DNA=0.456(C) P=5/9 anns=0
+2026-12-23 20:04:33,459 [INFO]   DNA ONWARDTEC.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:33,459 [INFO]   [1690/2659] ✓ ONWARDTEC.NS DNA=0.471(C) P=6/9 anns=0
+2026-12-23 20:04:38,221 [INFO]   DNA ORIENTCER.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:38,221 [INFO]   [1701/2659] ✓ ORIENTCER.NS DNA=0.463(C) P=8/9 anns=0
+2026-12-23 20:04:39,999 [INFO]   DNA ORIENTPPR.NS: 0.451 (C) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:04:40,000 [INFO]   [1705/2659] ✓ ORIENTPPR.NS DNA=0.451(C) P=5/9 anns=0
+2026-12-23 20:04:41,227 [INFO]   DNA ORIRAIL.NS: 0.408 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:04:43,319 [INFO]   DNA OSWALAGRO.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:43,319 [INFO]   [1713/2659] ✓ OSWALAGRO.NS DNA=0.469(C) P=4/9 anns=0
+2026-12-23 20:04:44,644 [INFO]   DNA OSWALSEEDS.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:04:46,387 [INFO]   DNA PAKKA.NS: 0.430 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:04:51,961 [INFO]   DNA PASHUPATI.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:51,961 [INFO]   [1742/2659] ✓ PASHUPATI.NS DNA=0.478(C) P=5/9 anns=0
+2026-12-23 20:04:52,805 [INFO]   DNA PASUPTAC.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:04:52,805 [INFO]   [1743/2659] ✓ PASUPTAC.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:04:54,456 [INFO]   DNA PATINTLOG.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:04:56,414 [INFO]   DNA PAVNAIND.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:04:56,414 [INFO]   [1749/2659] ✓ PAVNAIND.NS DNA=0.520(C) P=3/9 anns=0
+2026-12-23 20:04:59,892 [INFO]   DNA PDMJEPAPER.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:04:59,892 [INFO]   [1754/2659] ✓ PDMJEPAPER.NS DNA=0.504(C) P=6/9 anns=0
+2026-12-23 20:05:01,777 [INFO]   DNA PENINLAND.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:01,777 [INFO]   [1758/2659] ✓ PENINLAND.NS DNA=0.504(C) P=3/9 anns=0
+2026-12-23 20:05:06,139 [INFO]   DNA PIGL.NS: 0.480 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:06,139 [INFO]   [1775/2659] ✓ PIGL.NS DNA=0.480(C) P=1/9 anns=0
+2026-12-23 20:05:07,498 [INFO]   DNA PILITA.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:07,498 [INFO]   [1778/2659] ✓ PILITA.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 20:05:10,186 [INFO]   DNA PLASTIBLEN.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:05:10,186 [INFO]   [1786/2659] ✓ PLASTIBLEN.NS DNA=0.504(C) P=6/9 anns=0
+2026-12-23 20:05:11,423 [INFO]   DNA PLAZACABLE.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:05:11,423 [INFO]   [1788/2659] ✓ PLAZACABLE.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 20:05:18,099 [INFO]   DNA PONNIERODE.NS: 0.489 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:18,099 [INFO]   [1806/2659] ✓ PONNIERODE.NS DNA=0.489(C) P=5/9 anns=0
+2026-12-23 20:05:20,294 [INFO]   DNA PPL.NS: 0.412 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:21,859 [INFO]   DNA PRAENG.NS: 0.487 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:05:21,859 [INFO]   [1817/2659] ✓ PRAENG.NS DNA=0.487(C) P=7/9 anns=0
+2026-12-23 20:05:24,098 [INFO]   DNA PRAVEG.NS: 0.395 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:05:26,873 [INFO]   DNA PREMIERPOL.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:05:26,873 [INFO]   [1832/2659] ✓ PREMIERPOL.NS DNA=0.478(C) P=6/9 anns=0
+2026-12-23 20:05:28,614 [INFO]   DNA PRIMO.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:05:28,614 [INFO]   [1836/2659] ✓ PRIMO.NS DNA=0.471(C) P=8/9 anns=0
+2026-12-23 20:05:29,726 [INFO]   DNA PRIORITY.NS: 0.449 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:05:31,528 [INFO]   DNA PRITIKAUTO.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:31,528 [INFO]   [1842/2659] ✓ PRITIKAUTO.NS DNA=0.454(C) P=6/9 anns=0
+2026-12-23 20:05:32,671 [INFO]   DNA PROSTARM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:32,671 [INFO]   [1844/2659] ✓ PROSTARM.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:05:37,253 [INFO]   DNA PTL.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:37,253 [INFO]   [1854/2659] ✓ PTL.NS DNA=0.478(C) P=7/9 anns=0
+2026-12-23 20:05:40,088 [INFO]   DNA QMSMEDI.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:42,562 [INFO]   DNA RACE.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:05:42,563 [INFO]   [1869/2659] ✓ RACE.NS DNA=0.469(C) P=6/9 anns=0
+2026-12-23 20:05:43,833 [INFO]   DNA RADHIKAJWE.NS: 0.493 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:05:43,833 [INFO]   [1872/2659] ✓ RADHIKAJWE.NS DNA=0.493(C) P=5/9 anns=0
+2026-12-23 20:05:44,874 [INFO]   DNA RADIANTCMS.NS: 0.480 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:44,874 [INFO]   [1873/2659] ✓ RADIANTCMS.NS DNA=0.480(C) P=4/9 anns=0
+2026-12-23 20:05:46,145 [INFO]   DNA RADIOCITY.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:46,145 [INFO]   [1875/2659] ✓ RADIOCITY.NS DNA=0.487(C) P=3/9 anns=0
+2026-12-23 20:05:49,482 [INFO]   DNA RAJSREESUG.NS: 0.513 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:05:49,483 [INFO]   [1886/2659] ✓ RAJSREESUG.NS DNA=0.513(C) P=5/9 anns=0
+2026-12-23 20:05:50,631 [INFO]   DNA RAJTV.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:05:50,632 [INFO]   [1887/2659] ✓ RAJTV.NS DNA=0.505(C) P=8/9 anns=0
+2026-12-23 20:05:51,940 [INFO]   DNA RAMANEWS.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:51,940 [INFO]   [1889/2659] ✓ RAMANEWS.NS DNA=0.504(C) P=2/9 anns=0
+2026-12-23 20:05:54,642 [INFO]   DNA RANASUG.NS: 0.392 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:05:59,084 [INFO]   DNA RBZJEWEL.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:05:59,084 [INFO]   [1908/2659] ✓ RBZJEWEL.NS DNA=0.478(C) P=4/9 anns=0
+2026-12-23 20:06:02,382 [INFO]   DNA RELIABLE.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:02,382 [INFO]   [1919/2659] ✓ RELIABLE.NS DNA=0.520(C) P=7/9 anns=0
+2026-12-23 20:06:04,304 [INFO]   DNA REMSONSIND.NS: 0.517 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:06:04,305 [INFO]   [1924/2659] ✓ REMSONSIND.NS DNA=0.517(C) P=9/9 anns=0
+2026-12-23 20:06:08,843 [INFO]   DNA RITCO.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:06:08,844 [INFO]   [1941/2659] ✓ RITCO.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 20:06:10,419 [INFO]   DNA RKEC.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:11,534 [INFO]   DNA RKSWAMY.NS: 0.507 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:11,534 [INFO]   [1946/2659] ✓ RKSWAMY.NS DNA=0.507(C) P=6/9 anns=0
+2026-12-23 20:06:12,389 [INFO]   DNA RMC.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:12,389 [INFO]   [1947/2659] ✓ RMC.NS DNA=0.454(C) P=4/9 anns=0
+2026-12-23 20:06:13,677 [INFO]   DNA RNBDENIMS.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:13,677 [INFO]   [1950/2659] ✓ RNBDENIMS.NS DNA=0.528(C) P=5/9 anns=0
+2026-12-23 20:06:16,688 [INFO]   DNA ROLLT.NS: 0.502 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:06:16,688 [INFO]   [1953/2659] ✓ ROLLT.NS DNA=0.502(C) P=4/9 anns=0
+2026-12-23 20:06:19,362 [INFO]   DNA RPPINFRA.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:19,363 [INFO]   [1962/2659] ✓ RPPINFRA.NS DNA=0.454(C) P=5/9 anns=0
+2026-12-23 20:06:20,343 [INFO]   DNA RPPL.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:24,277 [INFO]   DNA RUBFILA.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:24,278 [INFO]   [1977/2659] ✓ RUBFILA.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 20:06:26,241 [INFO]   DNA RUDRA.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:26,241 [INFO]   [1982/2659] ✓ RUDRA.NS DNA=0.505(C) P=6/9 anns=0
+2026-12-23 20:06:27,681 [INFO]   DNA RUSHIL.NS: 0.445 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:06:30,245 [INFO]   DNA SADBHAV.NS: 0.428 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:35,576 [INFO]   DNA SAKHTISUG.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:35,576 [INFO]   [2007/2659] ✓ SAKHTISUG.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 20:06:38,207 [INFO]   DNA SAMBHAAV.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:38,208 [INFO]   [2015/2659] ✓ SAMBHAAV.NS DNA=0.505(C) P=6/9 anns=0
+2026-12-23 20:06:43,630 [INFO]   DNA SARLAPOLY.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:06:43,631 [INFO]   [2035/2659] ✓ SARLAPOLY.NS DNA=0.478(C) P=3/9 anns=0
+2026-12-23 20:06:44,952 [INFO]   DNA SATIA.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:06:44,952 [INFO]   [2038/2659] ✓ SATIA.NS DNA=0.504(C) P=4/9 anns=0
+2026-12-23 20:06:45,981 [INFO]   DNA SAURASHCEM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:06:45,981 [INFO]   [2040/2659] ✓ SAURASHCEM.NS DNA=0.463(C) P=8/9 anns=0
+2026-12-23 20:06:52,104 [INFO]   DNA SCODATUBES.NS: 0.473 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:06:52,104 [INFO]   [2057/2659] ✓ SCODATUBES.NS DNA=0.473(C) P=4/9 anns=0
+2026-12-23 20:06:53,997 [INFO]   DNA SECURKLOUD.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:06:57,172 [INFO]   DNA SETCO.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:06:57,173 [INFO]   [2073/2659] ✓ SETCO.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 20:07:02,386 [INFO]   DNA SHANKARA.NS: 0.522 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:02,386 [INFO]   [2093/2659] ✓ SHANKARA.NS DNA=0.522(C) P=4/9 anns=0
+2026-12-23 20:07:08,386 [INFO]   DNA SHINDL.NS: 0.390 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:07:09,664 [INFO]   DNA SHIVACEM.NS: 0.432 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:07:10,723 [INFO]   DNA SHIVALIK.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:07:10,723 [INFO]   [2113/2659] ✓ SHIVALIK.NS DNA=0.471(C) P=3/9 anns=0
+2026-12-23 20:07:11,581 [INFO]   DNA SHIVAMAUTO.NS: 0.517 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:07:11,581 [INFO]   [2114/2659] ✓ SHIVAMAUTO.NS DNA=0.517(C) P=4/9 anns=0
+2026-12-23 20:07:13,796 [INFO]   DNA SHRADHA.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:14,846 [INFO]   DNA SHREDIGCEM.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:14,847 [INFO]   [2122/2659] ✓ SHREDIGCEM.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 20:07:16,312 [INFO]   DNA SHREERAMA.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:16,313 [INFO]   [2126/2659] ✓ SHREERAMA.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:07:21,534 [INFO]   DNA SIGMA.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:21,534 [INFO]   [2145/2659] ✓ SIGMA.NS DNA=0.502(C) P=5/9 anns=0
+2026-12-23 20:07:23,196 [INFO]   DNA SIKKO.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:25,713 [INFO]   DNA SIL.NS: 0.528 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:07:25,713 [INFO]   [2151/2659] ✓ SIL.NS DNA=0.528(C) P=5/9 anns=0
+2026-12-23 20:07:26,535 [INFO]   DNA SILGO.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:34,744 [INFO]   DNA SNOWMAN.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:34,744 [INFO]   [2183/2659] ✓ SNOWMAN.NS DNA=0.456(C) P=5/9 anns=0
+2026-12-23 20:07:36,905 [INFO]   DNA SOLEX.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:36,905 [INFO]   [2189/2659] ✓ SOLEX.NS DNA=0.478(C) P=5/9 anns=0
+2026-12-23 20:07:38,506 [INFO]   DNA SONA.NS: 0.449 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:07:40,729 [INFO]   DNA SOUTHWEST.NS: 0.475 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:07:40,730 [INFO]   [2200/2659] ✓ SOUTHWEST.NS DNA=0.475(C) P=7/9 anns=0
+2026-12-23 20:07:44,921 [INFO]   DNA SPELS.NS: 0.414 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:07:45,842 [INFO]   DNA SPENCERS.NS: 0.504 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:07:45,842 [INFO]   [2209/2659] ✓ SPENCERS.NS DNA=0.504(C) P=4/9 anns=0
+2026-12-23 20:07:48,039 [INFO]   DNA SRD.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:48,039 [INFO]   [2215/2659] ✓ SRD.NS DNA=0.487(C) P=3/9 anns=0
+2026-12-23 20:07:50,129 [INFO]   DNA SRIT.NS: 0.449 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:07:51,321 [INFO]   DNA SRTL.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:51,321 [INFO]   [2223/2659] ✓ SRTL.NS DNA=0.528(C) P=6/9 anns=0
+2026-12-23 20:07:52,261 [INFO]   DNA SSDL.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:07:52,262 [INFO]   [2224/2659] ✓ SSDL.NS DNA=0.502(C) P=7/9 anns=0
+2026-12-23 20:07:53,926 [INFO]   DNA STANLEY.NS: 0.488 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:53,927 [INFO]   [2228/2659] ✓ STANLEY.NS DNA=0.488(C) P=5/9 anns=0
+2026-12-23 20:07:56,237 [INFO]   DNA STCINDIA.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:07:56,238 [INFO]   [2234/2659] ✓ STCINDIA.NS DNA=0.463(C) P=4/9 anns=0
+2026-12-23 20:08:03,374 [INFO]   DNA SUKHJITS.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:03,374 [INFO]   [2256/2659] ✓ SUKHJITS.NS DNA=0.463(C) P=3/9 anns=0
+2026-12-23 20:08:04,821 [INFO]   DNA SUMEETINDS.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:04,821 [INFO]   [2259/2659] ✓ SUMEETINDS.NS DNA=0.478(C) P=3/9 anns=0
+2026-12-23 20:08:10,601 [INFO]   DNA SUPREMEENG.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:11,745 [INFO]   DNA SUPREMEINF.NS: 0.473 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:11,745 [INFO]   [2283/2659] ✓ SUPREMEINF.NS DNA=0.473(C) P=3/9 anns=0
+2026-12-23 20:08:12,849 [INFO]   DNA SUPTANERY.NS: 0.465 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.30
+2026-12-23 20:08:12,849 [INFO]   [2285/2659] ✓ SUPTANERY.NS DNA=0.465(C) P=5/9 anns=0
+2026-12-23 20:08:14,480 [INFO]   DNA SURANASOL.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:08:15,431 [INFO]   DNA SURANAT&P.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:15,431 [INFO]   [2290/2659] ✓ SURANAT&P.NS DNA=0.502(C) P=3/9 anns=0
+2026-12-23 20:08:17,351 [INFO]   DNA SUTLEJTEX.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:17,352 [INFO]   [2295/2659] ✓ SUTLEJTEX.NS DNA=0.504(C) P=4/9 anns=0
+2026-12-23 20:08:18,686 [INFO]   DNA SUYOG.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:18,686 [INFO]   [2298/2659] ✓ SUYOG.NS DNA=0.456(C) P=5/9 anns=0
+2026-12-23 20:08:23,274 [INFO]   DNA SWARNSAR.NS: 0.465 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.30
+2026-12-23 20:08:23,274 [INFO]   [2309/2659] ✓ SWARNSAR.NS DNA=0.465(C) P=8/9 anns=0
+2026-12-23 20:08:24,143 [INFO]   DNA SWASTIKAIN.NS: 0.408 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:08:25,503 [INFO]   DNA SWISSMLTRY.NS: 0.447 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:08:28,470 [INFO]   DNA TAKE.NS: 0.495 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:28,470 [INFO]   [2323/2659] ✓ TAKE.NS DNA=0.495(C) P=3/9 anns=0
+2026-12-23 20:08:29,752 [INFO]   DNA TANAA.NS: 0.375 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:08:31,150 [INFO]   DNA TARACHAND.NS: 0.410 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:32,047 [INFO]   DNA TARAPUR.NS: 0.356 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.40 stage=0.85
+2026-12-23 20:08:42,193 [INFO]   DNA TECILCHEM.NS: 0.400 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.40 stage=0.85
+2026-12-23 20:08:44,453 [INFO]   DNA TERASOFT.NS: 0.469 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:44,453 [INFO]   [2368/2659] ✓ TERASOFT.NS DNA=0.469(C) P=5/9 anns=0
+2026-12-23 20:08:45,750 [INFO]   DNA TEXMOPIPES.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:08:49,223 [INFO]   DNA THEMISMED.NS: 0.486 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:08:49,223 [INFO]   [2382/2659] ✓ THEMISMED.NS DNA=0.486(C) P=2/9 anns=0
+2026-12-23 20:08:50,725 [INFO]   DNA THOMASCOTT.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:08:50,725 [INFO]   [2385/2659] ✓ THOMASCOTT.NS DNA=0.478(C) P=4/9 anns=0
+2026-12-23 20:08:52,036 [INFO]   DNA TICL.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:08:52,036 [INFO]   [2388/2659] ✓ TICL.NS DNA=0.505(C) P=3/9 anns=0
+2026-12-23 20:08:52,827 [INFO]   DNA TIERAMET.NS: 0.428 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:08:53,723 [INFO]   DNA TIGERLOGS.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:53,723 [INFO]   [2390/2659] ✓ TIGERLOGS.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 20:08:55,311 [INFO]   DNA TIKONA.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:08:55,311 [INFO]   [2394/2659] ✓ TIKONA.NS DNA=0.487(C) P=3/9 anns=0
+2026-12-23 20:09:01,919 [INFO]   DNA TNTELE.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:09:01,920 [INFO]   [2412/2659] ✓ TNTELE.NS DNA=0.520(C) P=4/9 anns=0
+2026-12-23 20:09:03,164 [INFO]   DNA TOLINS.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:03,165 [INFO]   [2414/2659] ✓ TOLINS.NS DNA=0.528(C) P=5/9 anns=0
+2026-12-23 20:09:05,832 [INFO]   DNA TPLPLASTEH.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:05,833 [INFO]   [2422/2659] ✓ TPLPLASTEH.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:09:06,991 [INFO]   DNA TRACXN.NS: 0.451 (C) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:06,991 [INFO]   [2423/2659] ✓ TRACXN.NS DNA=0.451(C) P=4/9 anns=0
+2026-12-23 20:09:08,592 [INFO]   DNA TRANSWORLD.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:08,592 [INFO]   [2427/2659] ✓ TRANSWORLD.NS DNA=0.487(C) P=4/9 anns=0
+2026-12-23 20:09:10,306 [INFO]   DNA TREL.NS: 0.498 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:10,306 [INFO]   [2432/2659] ✓ TREL.NS DNA=0.498(C) P=5/9 anns=0
+2026-12-23 20:09:12,053 [INFO]   DNA TRIGYN.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:15,201 [INFO]   DNA TTL.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:15,201 [INFO]   [2446/2659] ✓ TTL.NS DNA=0.502(C) P=4/9 anns=0
+2026-12-23 20:09:16,757 [INFO]   DNA TVSELECT.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:16,757 [INFO]   [2450/2659] ✓ TVSELECT.NS DNA=0.478(C) P=7/9 anns=0
+2026-12-23 20:09:20,327 [INFO]   DNA TVTODAY.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:20,327 [INFO]   [2455/2659] ✓ TVTODAY.NS DNA=0.489(C) P=6/9 anns=0
+2026-12-23 20:09:22,139 [INFO]   DNA UDAYJEW.NS: 0.423 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:09:24,064 [INFO]   DNA UFO.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:24,064 [INFO]   [2465/2659] ✓ UFO.NS DNA=0.454(C) P=6/9 anns=0
+2026-12-23 20:09:25,011 [INFO]   DNA UGARSUGAR.NS: 0.486 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:09:25,011 [INFO]   [2466/2659] ✓ UGARSUGAR.NS DNA=0.486(C) P=8/9 anns=0
+2026-12-23 20:09:26,888 [INFO]   DNA UMAEXPORTS.NS: 0.520 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:09:26,889 [INFO]   [2471/2659] ✓ UMAEXPORTS.NS DNA=0.520(C) P=8/9 anns=0
+2026-12-23 20:09:31,050 [INFO]   DNA UNIVASTU.NS: 0.412 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:33,574 [INFO]   DNA URJA.NS: 0.418 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:34,754 [INFO]   DNA USK.NS: 0.505 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:09:34,754 [INFO]   [2495/2659] ✓ USK.NS DNA=0.505(C) P=7/9 anns=0
+2026-12-23 20:09:36,597 [INFO]   DNA UYFINCORP.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:36,598 [INFO]   [2500/2659] ✓ UYFINCORP.NS DNA=0.463(C) P=6/9 anns=0
+2026-12-23 20:09:39,931 [INFO]   DNA VAISHALI.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:09:41,050 [INFO]   DNA VALIANTLAB.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:41,050 [INFO]   [2507/2659] ✓ VALIANTLAB.NS DNA=0.478(C) P=4/9 anns=0
+2026-12-23 20:09:43,394 [INFO]   DNA VASCONEQ.NS: 0.412 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:09:45,070 [INFO]   DNA VEDAVAAG.NS: 0.388 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.30
+2026-12-23 20:09:48,301 [INFO]   DNA VERANDA.NS: 0.512 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=1.00 stage=1.00
+2026-12-23 20:09:48,301 [INFO]   [2530/2659] ✓ VERANDA.NS DNA=0.512(C) P=8/9 anns=0
+2026-12-23 20:09:49,471 [INFO]   DNA VERTOZ.NS: 0.425 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:50,533 [INFO]   DNA VETO.NS: 0.454 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:50,533 [INFO]   [2534/2659] ✓ VETO.NS DNA=0.454(C) P=5/9 anns=0
+2026-12-23 20:09:51,609 [INFO]   DNA VGL.NS: 0.502 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:09:51,609 [INFO]   [2536/2659] ✓ VGL.NS DNA=0.502(C) P=6/9 anns=0
+2026-12-23 20:09:57,807 [INFO]   DNA VINEETLAB.NS: 0.454 (C) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:09:57,807 [INFO]   [2553/2659] ✓ VINEETLAB.NS DNA=0.454(C) P=3/9 anns=0
+2026-12-23 20:09:59,028 [INFO]   DNA VINYLINDIA.NS: 0.430 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:00,066 [INFO]   DNA VIPCLOTHNG.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:10:01,177 [INFO]   DNA VIPULLTD.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:10:02,230 [INFO]   DNA VIRINCHI.NS: 0.443 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:10:03,539 [INFO]   DNA VISACHROME.NS: 0.473 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:03,539 [INFO]   [2561/2659] ✓ VISACHROME.NS DNA=0.473(C) P=5/9 anns=0
+2026-12-23 20:10:04,597 [INFO]   DNA VISAKAIND.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=1.00
+2026-12-23 20:10:04,597 [INFO]   [2562/2659] ✓ VISAKAIND.NS DNA=0.471(C) P=9/9 anns=0
+2026-12-23 20:10:05,631 [INFO]   DNA VISHAL.NS: 0.447 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:10:07,570 [INFO]   DNA VIVIANA.NS: 0.386 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:08,650 [INFO]   DNA VIVIMEDLAB.NS: 0.420 (D) | rev=0.30 promo=0.20 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:10:09,765 [INFO]   DNA VIVOBIOT.NS: 0.465 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=1.00 stage=0.30
+2026-12-23 20:10:09,765 [INFO]   [2571/2659] ✓ VIVOBIOT.NS DNA=0.465(C) P=3/9 anns=0
+2026-12-23 20:10:10,961 [INFO]   DNA VLEGOV.NS: 0.463 (C) | rev=0.30 promo=0.35 cat=0.10 mcap=1.00 stage=0.85
+2026-12-23 20:10:10,961 [INFO]   [2573/2659] ✓ VLEGOV.NS DNA=0.463(C) P=5/9 anns=0
+2026-12-23 20:10:12,861 [INFO]   DNA VMSTMT.NS: 0.487 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:10:12,861 [INFO]   [2577/2659] ✓ VMSTMT.NS DNA=0.487(C) P=6/9 anns=0
+2026-12-23 20:10:13,678 [INFO]   DNA VNL.NS: 0.399 (D) | rev=0.30 promo=0.55 cat=0.10 mcap=0.85 stage=0.30
+2026-12-23 20:10:15,856 [INFO]   DNA VPRPL.NS: 0.445 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:10:18,366 [INFO]   DNA VTMLTD.NS: 0.423 (D) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.30
+2026-12-23 20:10:19,513 [INFO]   DNA WAAREEINDO.NS: 0.478 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:19,514 [INFO]   [2594/2659] ✓ WAAREEINDO.NS DNA=0.478(C) P=8/9 anns=0
+2026-12-23 20:10:21,433 [INFO]   DNA WANBURY.NS: 0.471 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:21,433 [INFO]   [2599/2659] ✓ WANBURY.NS DNA=0.471(C) P=6/9 anns=0
+2026-12-23 20:10:30,311 [INFO]   DNA WSI.NS: 0.463 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:30,311 [INFO]   [2627/2659] ✓ WSI.NS DNA=0.463(C) P=5/9 anns=0
+2026-12-23 20:10:31,654 [INFO]   DNA XCHANGING.NS: 0.504 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:31,654 [INFO]   [2629/2659] ✓ XCHANGING.NS DNA=0.504(C) P=8/9 anns=0
+2026-12-23 20:10:33,027 [INFO]   DNA XTGLOBAL.NS: 0.528 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.85 stage=0.85
+2026-12-23 20:10:33,027 [INFO]   [2632/2659] ✓ XTGLOBAL.NS DNA=0.528(C) P=5/9 anns=0
+2026-12-23 20:10:35,971 [INFO]   DNA ZEELEARN.NS: 0.440 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.85 stage=1.00
+2026-12-23 20:10:37,049 [INFO]   DNA ZEEMEDIA.NS: 0.406 (D) | rev=0.30 promo=0.35 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:42,210 [INFO]   DNA ZUARI.NS: 0.489 (C) | rev=0.30 promo=0.70 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:42,210 [INFO]   [2656/2659] ✓ ZUARI.NS DNA=0.489(C) P=5/9 anns=0
+2026-12-23 20:10:43,298 [INFO]   DNA ZUARIIND.NS: 0.456 (C) | rev=0.30 promo=0.55 cat=0.10 mcap=0.65 stage=0.85
+2026-12-23 20:10:43,298 [INFO]   [2657/2659] ✓ ZUARIIND.NS DNA=0.456(C) P=9/9 anns=0
+2026-12-23 20:10:43,721 [INFO] 
+Enriching top 30 with Screener.in...
+2026-12-23 20:10:43,721 [INFO] Enriching 30 candidates with Screener.in data...
+2026-12-23 20:10:43,721 [INFO]   [1/30] Screener fetch: MEDICO
+2026-12-23 20:10:47,249 [INFO]   [2/30] Screener fetch: LAMBODHARA
+2026-12-23 20:10:50,773 [INFO]   [3/30] Screener fetch: BHAGYANGR
+2026-12-23 20:10:54,206 [INFO]   [4/30] Screener fetch: SRTL
+2026-12-23 20:10:57,576 [INFO]   [5/30] Screener fetch: OMAXAUTO
+2026-12-23 20:11:01,021 [INFO]   [6/30] Screener fetch: KMSUGAR
+2026-12-23 20:11:04,451 [INFO]   [7/30] Screener fetch: REMSONSIND
+2026-12-23 20:11:07,896 [INFO]   [8/30] Screener fetch: NILAINFRA
+2026-12-23 20:11:11,273 [INFO]   [9/30] Screener fetch: BEARDSELL
+2026-12-23 20:11:14,686 [INFO]   [10/30] Screener fetch: XCHANGING
+2026-12-23 20:11:18,134 [INFO]   [11/30] Screener fetch: GINNIFILA
+2026-12-23 20:11:21,564 [INFO]   [12/30] Screener fetch: USK
+2026-12-23 20:11:25,007 [INFO]   [13/30] Screener fetch: TPLPLASTEH
+2026-12-23 20:11:28,371 [INFO]   [14/30] Screener fetch: DEVX
+2026-12-23 20:11:31,831 [INFO]   [15/30] Screener fetch: PLAZACABLE
+2026-12-23 20:11:35,254 [INFO]   [16/30] Screener fetch: SHREERAMA
+2026-12-23 20:11:38,641 [INFO]   [17/30] Screener fetch: PDMJEPAPER
+2026-12-23 20:11:42,076 [INFO]   [18/30] Screener fetch: PLASTIBLEN
+2026-12-23 20:11:45,460 [INFO]   [19/30] Screener fetch: TOLINS
+2026-12-23 20:11:48,955 [INFO]   [20/30] Screener fetch: MUFTI
+2026-12-23 20:11:52,399 [INFO]   [21/30] Screener fetch: WAAREEINDO
+2026-12-23 20:11:55,839 [INFO]   [22/30] Screener fetch: SSDL
+2026-12-23 20:11:59,246 [INFO]   [23/30] Screener fetch: VISAKAIND
+2026-12-23 20:12:02,685 [INFO]   [24/30] Screener fetch: RNBDENIMS
+2026-12-23 20:12:06,131 [INFO]   [25/30] Screener fetch: EXXARO
+2026-12-23 20:12:09,580 [INFO]   [26/30] Screener fetch: BMWVENTLTD
+2026-12-23 20:12:13,038 [INFO]   [27/30] Screener fetch: SIL
+2026-12-23 20:12:16,533 [INFO]   [28/30] Screener fetch: UYFINCORP
+2026-12-23 20:12:19,961 [INFO]   [29/30] Screener fetch: ALPINETEX
+2026-12-23 20:12:23,401 [INFO]   [30/30] Screener fetch: MARKOLINES
+2026-12-23 20:12:26,847 [INFO] Screener enrichment: 0/30 fetched successfully.
+2026-12-23 20:12:26,847 [INFO] Fetching concall signals for top 20...
+2026-12-23 20:12:29,290 [INFO]   🎙️ MEDICO.NS: concall=0.30 final=0.587
+2026-12-23 20:12:31,705 [INFO]   🎙️ LAMBODHARA.NS: concall=0.30 final=0.585
+2026-12-23 20:12:34,160 [INFO]   🎙️ BHAGYANGR.NS: concall=0.30 final=0.579
+2026-12-23 20:12:36,606 [INFO]   🎙️ SRTL.NS: concall=0.30 final=0.575
+2026-12-23 20:12:39,094 [INFO]   🎙️ OMAXAUTO.NS: concall=0.30 final=0.575
+2026-12-23 20:12:41,524 [INFO]   🎙️ KMSUGAR.NS: concall=0.30 final=0.574
+2026-12-23 20:12:43,948 [INFO]   🎙️ REMSONSIND.NS: concall=0.30 final=0.574
+2026-12-23 20:12:46,317 [INFO]   🎙️ NILAINFRA.NS: concall=0.30 final=0.566
+2026-12-23 20:12:48,875 [INFO]   🎙️ BEARDSELL.NS: concall=0.30 final=0.566
+2026-12-23 20:12:51,304 [INFO]   🎙️ XCHANGING.NS: concall=0.30 final=0.565
+2026-12-23 20:12:53,805 [INFO]   🎙️ GINNIFILA.NS: concall=0.30 final=0.563
+2026-12-23 20:12:56,292 [INFO]   🎙️ USK.NS: concall=0.30 final=0.562
+2026-12-23 20:12:58,786 [INFO]   🎙️ TPLPLASTEH.NS: concall=0.30 final=0.561
+2026-12-23 20:13:01,161 [INFO]   🎙️ DEVX.NS: concall=0.30 final=0.560
+2026-12-23 20:13:03,651 [INFO]   🎙️ PLAZACABLE.NS: concall=0.30 final=0.560
+2026-12-23 20:13:06,212 [INFO]   🎙️ SHREERAMA.NS: concall=0.30 final=0.559
+2026-12-23 20:13:08,594 [INFO]   🎙️ PDMJEPAPER.NS: concall=0.30 final=0.557
+2026-12-23 20:13:11,095 [INFO]   🎙️ PLASTIBLEN.NS: concall=0.30 final=0.556
+2026-12-23 20:13:13,651 [INFO]   🎙️ TOLINS.NS: concall=0.30 final=0.556
+2026-12-23 20:13:16,087 [INFO]   🎙️ MUFTI.NS: concall=0.30 final=0.554
+2026-12-23 20:13:16,087 [INFO] Layer 2 v5: 271 passed → 15 final
+2026-12-23 20:13:16,088 [INFO] 
+▶ Conviction plays...
+2026-12-23 20:13:16,088 [INFO]   0 conviction plays
+2026-12-23 20:13:16,088 [INFO] 
+▶ Persistence tracker...
+2026-12-23 20:13:16,088 [INFO] ▶ Running scan history tracker...
+2026-12-23 20:13:16,117 [INFO]   Tracker: 15 enriched, 0 watch_now (regime=NEUTRAL), 210 total in history
+2026-12-23 20:13:16,121 [INFO] 
+✅ Done — L1:2 L2:15 Conviction:0 WatchNow:0
